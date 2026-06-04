@@ -1,0 +1,1590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX'); // Replace with your Measurement ID
+</script>
+<title>Interactive 3D Maths & Science Lab for Schools | 3D Projector + Content KG–10 | Edugenius</title>
+<meta name="description" content="Edugenius 3D Maths & Science Lab: immersive 3D content for Maths, Physics, Chemistry and Biology KG–Class 10. 3D Projector, Screen & Glasses included. CBSE, ICSE, State Board, IB & Cambridge aligned. 5-year warranty. Trusted by 900+ Indian schools.">
+<meta name="keywords" content="3D science lab for school India, interactive 3D maths lab, 3D projector school lab, 3D science content CBSE, virtual science lab India, Edugenius 3D lab">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Edugenius Softwares LLP">
+<meta property="og:title" content="Interactive 3D Maths & Science Lab for Schools | Edugenius">
+<meta property="og:description" content="Immersive 3D content for Maths, Physics, Chemistry & Biology — KG to Class 10. All boards. 5-year warranty. 900+ schools trust Edugenius.">
+<meta property="og:type" content="product">
+<meta property="og:url" content="https://edugenius.in/3d-maths-science-labs/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Edugenius Interactive 3D Maths & Science Lab",
+  "description": "End-to-end 3D Maths and Science lab solution for schools KG to Class 10. Includes 3D Projector, Screen, Glasses, software with concept videos, 3D practicals, simulations, games and quizzes. Aligned to CBSE, ICSE, State Board, IB and Cambridge. 5-year warranty.",
+  "brand": { "@type": "Brand", "name": "Edugenius" },
+  "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "priceCurrency": "INR" },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "900" }
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Fraunces:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    /* Brand core — same as main site */
+    --navy:      #0B1628;
+    --navy-2:    #112240;
+    --navy-3:    #1A3456;
+    --blue:      #1E6FD9;
+    --blue-lt:   #3B8AF0;
+    --gold:      #E8A234;
+    --gold-lt:   #F5BE6A;
+    --teal:      #0EA5C9;
+    --teal-lt:   #38BDF8;
+    --white:     #FFFFFF;
+    --off:       #F4F7FC;
+    --slate:     #8AA0BF;
+    --border:    #1E3A5F;
+    --border-lt: #DDE5EF;
+    --radius:    14px;
+
+    /* 3D Lab page accent — deep emerald threaded through the brand */
+    --lab:       #059669;
+    --lab-lt:    #10B981;
+    --lab-pale:  #ECFDF5;
+    --lab-mid:   #047857;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--white);
+    color: var(--navy);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* noise overlay */
+  body::after {
+    content: '';
+    position: fixed; inset: 0; z-index: 9999;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none; opacity: 0.6;
+  }
+
+  /* ── NAV ── */
+ 
+/* ── NAV ── */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 500;
+  height: 100px;
+  width: 100%;
+  background: rgba(245, 247, 250, 0.97);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(30, 111, 217, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5%;
+  animation: navSlide 0.5s ease-out;
+}
+
+/* LOGO */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.nav-logo-mark img {
+  width: 100px;
+  height: 70px;
+  object-fit: contain;
+  display: block;
+}
+
+/* NAV ANIMATION */
+@keyframes navSlide {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
+}
+
+.nav-links li {
+  list-style: none;
+}
+
+.nav-links a {
+  color: rgba(0, 0, 0, 0.7);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 9px 14px;
+  border-radius: 7px;
+  transition: all 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: #0d182a;
+  background: rgba(30, 111, 217, 0.08);
+}
+
+/* CTA BUTTON */
+.nav-cta {
+  background: linear-gradient(135deg, var(--blue), var(--teal));
+  color: var(--white);
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 16px rgba(30, 111, 217, 0.35);
+}
+
+.nav-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(30, 111, 217, 0.5);
+}
+
+/* ── BREADCRUMB ── */
+.breadcrumb {
+  position: sticky;
+  top: 100px;           /* sits flush under the nav */
+  z-index: 499;         /* one below nav */
+  background: var(--off);
+  border-bottom: 1px solid var(--border-lt);
+  padding: 12px 5%;
+  height: 50px;
+  font-size: 13px;
+  color: #7090a0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.breadcrumb a {
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb span {
+  margin: 0 6px;
+}
+
+/* ── MOBILE ── */
+@media (max-width: 900px) {
+  nav {
+    height: auto;
+    padding: 14px 5%;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .nav-logo-mark img {
+    width: 80px;
+    height: 60px;
+  }
+
+  .nav-cta {
+    width: 100%;
+    text-align: center;
+  }
+
+  .breadcrumb {
+    top: auto;           /* nav height is dynamic on mobile */
+    position: relative;  /* don't sticky-stick on mobile */
+  }
+}
+  /* ── HERO ── */
+  .hero {
+    background: var(--navy);
+    padding: 88px 5% 0;
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 64px; align-items: end;
+    min-height: 560px;
+    position: relative; overflow: hidden;
+  }
+  .hero-glow-1 {
+    position: absolute; top: -100px; right: -80px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(5,150,105,0.2) 0%, transparent 65%);
+    pointer-events: none; animation: glowPulse 9s ease-in-out infinite;
+  }
+  .hero-glow-2 {
+    position: absolute; bottom: -80px; left: -60px;
+    width: 360px; height: 360px;
+    background: radial-gradient(circle, rgba(14,165,201,0.12) 0%, transparent 65%);
+    pointer-events: none; animation: glowPulse 12s ease-in-out infinite reverse;
+  }
+  @keyframes glowPulse {
+    0%,100% { opacity: 0.6; transform: scale(1); }
+    50%      { opacity: 1;   transform: scale(1.08); }
+  }
+  .hero-grid-lines {
+    position: absolute; inset: 0; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(5,150,105,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(5,150,105,0.06) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+  .hero-content { position: relative; z-index: 2; padding-bottom: 80px; }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(5,150,105,0.15);
+    border: 1px solid rgba(5,150,105,0.4);
+    border-radius: 100px; padding: 7px 16px;
+    font-size: 12px; font-weight: 600; color: #6EE7B7;
+    letter-spacing: 0.06em; margin-bottom: 24px;
+    animation: fadeUp 0.7s ease-out both;
+  }
+  .badge-dot {
+    width: 7px; height: 7px; border-radius: 50%; background: var(--lab-lt);
+    animation: dotBlink 2s ease-in-out infinite;
+  }
+  @keyframes dotBlink {
+    0%,100% { opacity: 1; box-shadow: 0 0 0 0 rgba(16,185,129,0.5); }
+    50%      { opacity: 0.8; box-shadow: 0 0 0 5px rgba(16,185,129,0); }
+  }
+
+  .hero h1 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(32px,4vw,54px); font-weight: 800;
+    color: var(--white); line-height: 1.08; margin-bottom: 20px;
+    animation: fadeUp 0.7s ease-out 0.15s both;
+  }
+  .hero h1 em {
+    font-style: italic;
+    background: linear-gradient(90deg, var(--gold), var(--gold-lt));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  }
+  .hero p {
+    color: var(--slate); font-size: 16px; line-height: 1.75;
+    margin-bottom: 28px; max-width: 480px;
+    animation: fadeUp 0.7s ease-out 0.3s both;
+  }
+  .hero-chips {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px;
+    animation: fadeUp 0.7s ease-out 0.38s both;
+  }
+  .chip {
+    background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 100px; padding: 6px 14px;
+    font-size: 12px; font-weight: 500; color: rgba(255,255,255,0.85);
+  }
+  .hero-btns {
+    display: flex; gap: 14px; flex-wrap: wrap;
+    animation: fadeUp 0.7s ease-out 0.45s both;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--lab), var(--lab-lt));
+    color: var(--white); padding: 14px 28px; border-radius: 10px;
+    font-size: 15px; font-weight: 600; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 8px;
+    border: none; cursor: pointer;
+    box-shadow: 0 6px 20px rgba(5,150,105,0.4);
+    transition: all 0.3s;
+  }
+  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(5,150,105,0.55); }
+  .btn-outline {
+    border: 1.5px solid rgba(255,255,255,0.2); color: rgba(255,255,255,0.85);
+    padding: 13px 26px; border-radius: 10px;
+    font-size: 15px; font-weight: 600; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(255,255,255,0.05); cursor: pointer; transition: all 0.3s;
+  }
+  .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.35); transform: translateY(-2px); }
+
+  @keyframes fadeUp {
+    from { transform: translateY(24px); opacity: 0; }
+    to   { transform: translateY(0);    opacity: 1; }
+  }
+
+  /* Lab Visual */
+  .hero-visual {
+    position: relative; z-index: 2;
+    display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+    animation: fadeUp 0.7s ease-out 0.2s both;
+  }
+  .lab-frame {
+    width: 100%; max-width: 420px;
+    background: rgba(5,150,105,0.08);
+    border: 1.5px solid rgba(5,150,105,0.3);
+    border-radius: 18px 18px 0 0; border-bottom: none;
+    padding: 20px 18px 0;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.4), 0 0 50px rgba(5,150,105,0.1);
+    position: relative; overflow: hidden;
+  }
+  .lab-frame::before {
+    content: ''; position: absolute; inset: 0;
+    background: repeating-linear-gradient(0deg, transparent, transparent 28px, rgba(5,150,105,0.03) 28px, rgba(5,150,105,0.03) 29px);
+  }
+  .projector-bar {
+    background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 10px; padding: 10px 14px;
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 14px; position: relative; z-index: 2;
+  }
+  .proj-label { font-size: 10px; font-weight: 700; color: #6EE7B7; letter-spacing: .08em; }
+  .proj-beam-badge { background: var(--gold); color: var(--navy); font-size: 8px; font-weight: 800; padding: 2px 8px; border-radius: 100px; letter-spacing: .06em; }
+  .proj-dots { display: flex; gap: 4px; }
+  .proj-dot { width: 6px; height: 6px; border-radius: 50%; }
+
+  .beam-shape {
+    width: 0; height: 0;
+    border-left: 80px solid transparent;
+    border-right: 80px solid transparent;
+    border-top: 28px solid rgba(255,220,50,0.12);
+    margin: 0 auto 12px;
+  }
+
+  .lab-screen {
+    background: rgba(0,20,15,0.7); border: 1px solid rgba(5,150,105,0.25);
+    border-radius: 10px; padding: 16px; position: relative; z-index: 2;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+  }
+  .lab-card {
+    background: rgba(5,150,105,0.18); border: 1px solid rgba(5,150,105,0.3);
+    border-radius: 8px; padding: 12px 8px; text-align: center;
+    transition: all 0.3s;
+  }
+  .lab-card:hover { background: rgba(5,150,105,0.35); transform: translateY(-2px); }
+  .lab-card .l-ico { font-size: 22px; margin-bottom: 4px; }
+  .lab-card p { color: rgba(255,255,255,0.7); font-size: 10px; font-weight: 500; }
+
+  .glasses-bar {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 14px 0 18px; color: rgba(255,255,255,0.45); font-size: 11px;
+    font-weight: 500; letter-spacing: .03em; position: relative; z-index: 2;
+  }
+
+  /* Subject strip */
+  .subject-strip {
+    background: linear-gradient(90deg, var(--lab-mid), var(--lab));
+    display: grid; grid-template-columns: repeat(4,1fr);
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .subject-tile {
+    text-align: center; padding: 28px 16px;
+    border-right: 1px solid rgba(255,255,255,0.1);
+    transition: background 0.25s; cursor: default;
+  }
+  .subject-tile:last-child { border-right: none; }
+  .subject-tile:hover { background: rgba(255,255,255,0.08); }
+  .subject-tile .s-ico { font-size: 30px; margin-bottom: 10px; }
+  .subject-tile h3 { font-family: 'Fraunces', serif; font-size: 15px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+  .subject-tile p { font-size: 12px; color: rgba(255,255,255,0.65); line-height: 1.5; }
+
+  /* ── STATS BAR ── */
+  .stats-bar {
+    background: var(--navy-2);
+    border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    padding: 36px 5%;
+    display: grid; grid-template-columns: repeat(4,1fr);
+  }
+  .stat-item {
+    text-align: center; padding: 16px 20px;
+    border-right: 1px solid var(--border); transition: background 0.3s;
+  }
+  .stat-item:last-child { border-right: none; }
+  .stat-item:hover { background: rgba(5,150,105,0.05); }
+  .stat-num {
+    font-family: 'Fraunces', serif; font-size: 34px; font-weight: 800;
+    background: linear-gradient(135deg, var(--white), #6EE7B7);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  }
+  .stat-lbl { color: var(--slate); font-size: 13px; margin-top: 5px; font-weight: 500; }
+
+  /* ── SHARED ── */
+  section { padding: 88px 5%; }
+
+  .section-label {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; font-weight: 700; letter-spacing: 0.1em;
+    color: var(--lab-lt); margin-bottom: 14px; text-transform: uppercase;
+  }
+  .section-label::before {
+    content: ''; width: 18px; height: 2px; background: var(--lab-lt);
+    display: inline-block; border-radius: 2px;
+  }
+  .section-title {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(26px,3vw,40px); font-weight: 800; line-height: 1.15;
+    margin-bottom: 14px; color: var(--navy);
+  }
+  .section-sub { color: #546E7A; font-size: 16px; line-height: 1.75; max-width: 560px; }
+  .section-head { margin-bottom: 52px; }
+  .section-head.center { text-align: center; }
+  .section-head.center .section-sub { margin: 0 auto; }
+  .section-head.center .section-label { justify-content: center; }
+  .section-head.center .section-label::before { display: none; }
+  .section-head.center .section-label::after {
+    content: ''; width: 18px; height: 2px; background: var(--lab-lt);
+    display: inline-block; border-radius: 2px;
+  }
+
+  /* ── CONTENT TYPES ── */
+  .content-section {
+    background: #F0FDF9;
+    background-image: radial-gradient(circle at 20% 50%, rgba(5,150,105,0.05) 0%, transparent 50%),
+                      radial-gradient(circle at 80% 20%, rgba(14,165,201,0.05) 0%, transparent 50%);
+  }
+  .content-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
+
+  .content-card {
+    background: var(--white); border: 1px solid var(--border-lt);
+    border-radius: var(--radius); padding: 30px;
+    position: relative; overflow: hidden; transition: all 0.3s;
+  }
+  .content-card::after {
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, var(--lab), var(--lab-lt));
+    transform: scaleX(0); transform-origin: left; transition: transform 0.35s;
+  }
+  .content-card:hover::after { transform: scaleX(1); }
+  .content-card:hover { transform: translateY(-10px); border-color: rgba(5,150,105,0.25); box-shadow: 0 16px 40px rgba(5,150,105,0.1); }
+
+  .content-pill {
+    display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .06em;
+    padding: 4px 10px; border-radius: 100px; margin-bottom: 14px;
+    background: var(--lab-pale); color: var(--lab-mid);
+    border: 1px solid rgba(5,150,105,0.2);
+  }
+  .content-icon-wrap {
+    width: 52px; height: 52px; border-radius: 13px;
+    background: linear-gradient(135deg, rgba(5,150,105,0.1), rgba(16,185,129,0.1));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 24px; margin-bottom: 18px; transition: all 0.3s;
+  }
+  .content-card:hover .content-icon-wrap { transform: scale(1.08) rotate(4deg); background: linear-gradient(135deg, rgba(5,150,105,0.2), rgba(16,185,129,0.2)); }
+  .content-card h3 { font-family: 'Fraunces', serif; font-size: 17px; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+  .content-card p { color: #5A7080; font-size: 14px; line-height: 1.7; }
+
+  /* ── SUBJECTS TAB ── */
+  .subjects-section {
+    background: #e9e9e9;
+    background-image: radial-gradient(ellipse at 90% 80%, rgba(14,165,201,0.04) 0%, transparent 60%);
+  }
+  .subjects-tabs {
+    display: grid; grid-template-columns: repeat(4,1fr);
+    border: 1.5px solid var(--border-lt); border-radius: var(--radius);
+    overflow: hidden; margin-bottom: 32px;
+  }
+  .subject-tab {
+    padding: 20px 14px; text-align: center; cursor: pointer;
+    border-right: 1px solid var(--border-lt); transition: all 0.25s;
+    background: var(--white);
+  }
+  .subject-tab:last-child { border-right: none; }
+  .subject-tab .t-ico { font-size: 26px; margin-bottom: 8px; }
+  .subject-tab h4 { font-family: 'Fraunces', serif; font-size: 14px; font-weight: 700; color: #5A7080; }
+  .subject-tab.active { background: linear-gradient(135deg, var(--lab-mid), var(--lab)); }
+  .subject-tab.active h4 { color: #fff; }
+  .subject-tab:not(.active):hover { background: var(--lab-pale); }
+  .subject-tab:not(.active):hover h4 { color: var(--lab); }
+
+  .subject-panels > div { display: none; }
+  .subject-panels > div.active { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+
+  .topic-card {
+    background: var(--off); border: 1px solid var(--border-lt);
+    border-radius: var(--radius); padding: 28px;
+  }
+  .topic-card h3 { font-family: 'Fraunces', serif; font-size: 18px; font-weight: 700; color: var(--navy); margin-bottom: 18px; }
+  .topic-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .topic-list li {
+    display: flex; align-items: flex-start; gap: 10px;
+    font-size: 14px; color: #3A4F60; line-height: 1.65;
+  }
+  .topic-list li::before {
+    content: ''; width: 7px; height: 7px; border-radius: 50%;
+    background: var(--lab-lt); flex-shrink: 0; margin-top: 6px;
+  }
+
+  .formats-card {
+    background: linear-gradient(150deg, var(--navy-2), var(--navy-3));
+    border: 1px solid rgba(5,150,105,0.3);
+    border-radius: var(--radius); padding: 28px;
+  }
+  .formats-card h3 { font-family: 'Fraunces', serif; font-size: 18px; font-weight: 700; color: var(--white); margin-bottom: 18px; }
+  .format-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+  .format-pill {
+    background: rgba(5,150,105,0.2); border: 1px solid rgba(5,150,105,0.3);
+    color: #6EE7B7; border-radius: 100px; padding: 6px 14px;
+    font-size: 12px; font-weight: 600;
+  }
+  .grade-box {
+    background: rgba(5,150,105,0.12); border: 1px solid rgba(5,150,105,0.25);
+    border-radius: 10px; padding: 14px 16px;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .grade-box .g-num { font-family: 'Fraunces', serif; font-size: 26px; font-weight: 800; color: var(--gold); }
+  .grade-box p { color: var(--slate); font-size: 13px; line-height: 1.5; }
+
+  /* ── HARDWARE ── */
+  .hardware-section {
+    background: #e9e9e9;
+    background-image: radial-gradient(circle at 80% 30%, rgba(14,165,201,0.05) 0%, transparent 50%);
+  }
+  .hardware-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+  .hw-list { display: flex; flex-direction: column; gap: 16px; }
+  .hw-item {
+    background: var(--white); border: 1px solid var(--border-lt);
+    border-radius: var(--radius); padding: 22px;
+    display: flex; align-items: flex-start; gap: 16px; transition: all 0.25s;
+  }
+  .hw-item:hover { border-color: rgba(5,150,105,0.35); transform: translateX(4px); box-shadow: 0 6px 20px rgba(5,150,105,0.08); }
+  .hw-icon {
+    width: 50px; height: 50px; border-radius: 13px; flex-shrink: 0;
+    background: linear-gradient(135deg, rgba(5,150,105,0.1), rgba(16,185,129,0.1));
+    display: flex; align-items: center; justify-content: center; font-size: 22px;
+    transition: all 0.25s;
+  }
+  .hw-item:hover .hw-icon { transform: scale(1.08); background: linear-gradient(135deg, rgba(5,150,105,0.2), rgba(16,185,129,0.2)); }
+  .hw-item h4 { font-family: 'Fraunces', serif; font-size: 16px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+  .hw-item p { color: #5A7080; font-size: 14px; line-height: 1.65; }
+  .hw-optional {
+    display: inline-block; background: rgba(232,162,52,0.15); color: #B07A1A;
+    font-size: 9px; font-weight: 700; padding: 2px 8px; border-radius: 100px;
+    border: 1px solid rgba(232,162,52,0.3); margin-left: 8px; vertical-align: middle;
+  }
+
+  .hw-callout {
+    background: linear-gradient(150deg, var(--navy-2), var(--navy-3));
+    border: 1px solid rgba(5,150,105,0.35);
+    border-radius: var(--radius); padding: 36px 30px;
+  }
+  .hw-callout h3 { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 700; color: var(--white); margin-bottom: 12px; }
+  .hw-callout > p { color: var(--slate); font-size: 14px; line-height: 1.75; margin-bottom: 16px; }
+  .hw-stats { display: flex; flex-direction: column; gap: 0; margin-top: 8px; }
+  .hw-stat { display: flex; align-items: center; gap: 16px; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
+  .hw-stat:last-child { border-bottom: none; }
+  .hw-stat-num { font-family: 'Fraunces', serif; font-size: 30px; font-weight: 800; color: var(--gold); min-width: 64px; }
+  .hw-stat-txt { color: rgba(255,255,255,0.8); font-size: 13.5px; line-height: 1.55; }
+
+  /* ── COMPARISON ── */
+  .comparison-section { background: var(--off); }
+  .comp-wrap {
+    background: var(--white); border: 1px solid var(--border-lt);
+    border-radius: var(--radius); overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+  }
+  .comp-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .comp-table thead { background: var(--navy); }
+  .comp-table thead th { color: rgba(255,255,255,0.85); padding: 18px 22px; text-align: left; font-weight: 600; font-size: 13px; }
+  .comp-table thead th.hl { background: var(--lab); color: #fff; }
+  .comp-table tbody tr { border-bottom: 1px solid var(--border-lt); }
+  .comp-table tbody tr:last-child { border-bottom: none; }
+  .comp-table td { padding: 14px 22px; background: var(--white); vertical-align: middle; }
+  .comp-table td:first-child { color: #5A7080; font-weight: 600; font-size: 13px; background: var(--off); width: 34%; }
+  .comp-table td.hl { background: #EDFAF5; color: var(--navy); font-weight: 500; }
+  .tick { color: #1B6E20; font-weight: 700; }
+  .cross { color: #B71C1C; font-weight: 700; }
+  .comp-badge {
+    display: inline-block; background: var(--lab); color: #fff;
+    font-size: 9px; font-weight: 700; padding: 2px 8px;
+    border-radius: 100px; letter-spacing: .05em; vertical-align: middle; margin-left: 6px;
+  }
+
+  /* ── BOARDS ── */
+  .boards-section {
+    background: #e9e9e9;
+    background-image: radial-gradient(ellipse at 10% 60%, rgba(5,150,105,0.04) 0%, transparent 50%);
+  }
+  .boards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px,1fr)); gap: 16px; margin-bottom: 44px; }
+  .board-card {
+    background: var(--off); border: 1px solid var(--border-lt);
+    border-radius: var(--radius); padding: 24px 18px; text-align: center; transition: all 0.3s;
+  }
+  .board-card:hover { border-color: rgba(5,150,105,0.35); transform: translateY(-4px); box-shadow: 0 10px 28px rgba(5,150,105,0.1); background: var(--white); }
+  .board-card .b-ico { font-size: 30px; margin-bottom: 10px; }
+  .board-card h4 { font-family: 'Fraunces', serif; font-size: 16px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+  .board-card p { color: #7090A0; font-size: 12px; line-height: 1.5; }
+
+  /* ── WHY 3D (dark) ── */
+  .why-section { background: var(--navy); padding: 88px 5%; }
+  .why-section .section-title { color: var(--white); }
+  .why-section .section-sub { color: var(--slate); }
+
+  .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap: 20px; }
+  .why-card {
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--radius); padding: 28px 24px; transition: all 0.3s;
+  }
+  .why-card:hover { background: rgba(255,255,255,0.08); border-color: rgba(5,150,105,0.4); transform: translateY(-6px); box-shadow: 0 14px 36px rgba(0,0,0,0.3); }
+  .why-icon {
+    width: 48px; height: 48px; border-radius: 12px;
+    background: rgba(5,150,105,0.15); border: 1px solid rgba(5,150,105,0.25);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; margin-bottom: 16px; transition: all 0.3s;
+  }
+  .why-card:hover .why-icon { background: rgba(5,150,105,0.3); transform: scale(1.08); }
+  .why-card h4 { font-size: 16px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+  .why-card p { color: var(--slate); font-size: 13px; line-height: 1.65; }
+
+  .why-stats-row {
+    display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 60px;
+  }
+  .why-stat {
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--radius); padding: 28px; text-align: center;
+  }
+  .why-stat-num { font-family: 'Fraunces', serif; font-size: 44px; font-weight: 800; color: var(--gold); }
+  .why-stat-lbl { color: var(--slate); font-size: 13px; margin-top: 6px; }
+
+  /* ── FAQ ── */
+  .faq-section {
+    background: var(--off);
+    background-image: radial-gradient(circle at 70% 30%, rgba(5,150,105,0.04) 0%, transparent 50%);
+  }
+  .faq-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+  .faq-list { display: flex; flex-direction: column; }
+  .faq-item { border-bottom: 1px solid var(--border-lt); }
+  .faq-q {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 18px 0; cursor: pointer; font-weight: 600; font-size: 15px;
+    color: var(--navy); list-style: none; gap: 16px;
+  }
+  .faq-q::-webkit-details-marker { display: none; }
+  details[open] .faq-q { color: var(--lab); }
+  .faq-chevron { font-size: 18px; flex-shrink: 0; color: var(--lab-lt); transition: transform .25s; }
+  details[open] .faq-chevron { transform: rotate(45deg); }
+  .faq-a { padding: 0 0 18px; color: #546E7A; font-size: 14.5px; line-height: 1.75; }
+
+  .seo-box {
+    background: var(--navy-2); border: 1px solid rgba(5,150,105,0.25);
+    border-radius: var(--radius); padding: 32px;
+  }
+  .seo-box h3 { font-family: 'Fraunces', serif; font-size: 20px; font-weight: 700; color: var(--white); margin-bottom: 16px; }
+  .seo-box p { color: var(--slate); font-size: 14.5px; line-height: 1.8; margin-bottom: 14px; }
+  .seo-box p:last-child { margin-bottom: 0; }
+
+  /* ── CONTACT ── */
+  .contact-wrap { background: var(--white); padding: 88px 5%; }
+  .contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; max-width: 1100px; margin: 0 auto; }
+  .contact-left .section-title { color: var(--navy); }
+  .contact-left .section-sub { color: #546E7A; margin-bottom: 36px; }
+  .contact-info-list { display: flex; flex-direction: column; gap: 18px; }
+  .contact-info-item { display: flex; align-items: center; gap: 16px; transition: transform 0.25s; }
+  .contact-info-item:hover { transform: translateX(5px); }
+  .ci-icon {
+    width: 46px; height: 46px; border-radius: 12px; flex-shrink: 0;
+    background: rgba(5,150,105,0.08); border: 1px solid rgba(5,150,105,0.2);
+    display: flex; align-items: center; justify-content: center; transition: all 0.25s;
+  }
+  .contact-info-item:hover .ci-icon { background: rgba(5,150,105,0.16); }
+  .ci-icon svg { width: 20px; height: 20px; }
+  .ci-text { font-size: 14px; font-weight: 500; color: var(--navy); }
+
+  .contact-form {
+    background: var(--off); border: 1px solid var(--border-lt);
+    border-radius: 20px; padding: 38px; box-shadow: 0 8px 40px rgba(0,0,0,0.06);
+  }
+  .contact-form h3 { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 700; color: var(--navy); margin-bottom: 28px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+  .form-group label { font-size: 12px; font-weight: 700; color: var(--lab); letter-spacing: 0.05em; text-transform: uppercase; }
+  .form-group input, .form-group select, .form-group textarea {
+    border: 1.5px solid #D0DAE8; border-radius: 9px; padding: 12px 14px;
+    font-family: 'Plus Jakarta Sans', sans-serif; font-size: 14px; color: var(--navy);
+    background: var(--white); outline: none; transition: all 0.25s;
+  }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    border-color: var(--lab); box-shadow: 0 0 0 3px rgba(5,150,105,0.1);
+  }
+  .form-group textarea { resize: vertical; min-height: 88px; }
+ .form-submit {
+    width: 70%;
+    background: linear-gradient(135deg, var(--lab), var(--lab-lt));
+    color: var(--white); border: none; border-radius: 10px;
+    padding: 14px; font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 15px; font-weight: 700; cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(30,111,217,0.3);
+  }
+  .form-submit:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(30,111,217,0.45); }
+
+  /* ── SUCCESS / ERROR MODAL ── */
+  .demo-overlay {
+    position: fixed; inset: 0; z-index: 8000;
+    background: rgba(11,22,40,0.72); backdrop-filter: blur(10px);
+    display: flex; align-items: center; justify-content: center; padding: 20px;
+    animation: overlayFadeIn 0.3s ease-out both;
+  }
+  @keyframes overlayFadeIn { from { opacity: 0; } to { opacity: 1; } }
+  .demo-modal {
+    background: #fff; border-radius: 24px; padding: 52px 40px 44px;
+    max-width: 440px; width: 100%; text-align: center;
+    box-shadow: 0 40px 100px rgba(0,0,0,0.35);
+    animation: modalBounceIn 0.5s cubic-bezier(0.34,1.56,0.64,1) both;
+  }
+  @keyframes modalBounceIn {
+    from { transform: scale(0.7) translateY(40px); opacity: 0; }
+    to   { transform: scale(1)   translateY(0);    opacity: 1; }
+  }
+  .demo-modal-icon { width: 80px; height: 80px; border-radius: 50%; margin: 0 auto 22px; display: flex; align-items: center; justify-content: center; }
+  .demo-modal-icon.success { background: linear-gradient(135deg, #e8f4ff, #d0faf0); border: 2px solid rgba(5,150,105,0.2); animation: iconPulse 2s ease-in-out 0.8s infinite; }
+  @keyframes iconPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(5,150,105,0.25); } 50% { box-shadow: 0 0 0 14px rgba(5,150,105,0); } }
+  .demo-modal-icon.error { background: linear-gradient(135deg, #fff2f2, #ffe0e0); border: 2px solid rgba(220,50,50,0.2); }
+  .demo-modal-icon svg { width: 38px; height: 38px; }
+  .demo-modal h2 { font-family: 'Fraunces', serif; font-size: 24px; font-weight: 800; color: #0B1628; margin-bottom: 10px; }
+  .demo-modal p { color: #546E7A; font-size: 15px; line-height: 1.7; margin-bottom: 28px; }
+  .demo-modal-details { background: #f4f7fc; border: 1px solid #dde5ef; border-radius: 12px; padding: 14px 18px; font-size: 13px; color: #3A4F60; margin-bottom: 26px; text-align: left; }
+  .demo-modal-details strong { color: #0B1628; }
+  .demo-modal-close { background: linear-gradient(135deg, var(--lab), var(--lab-lt)); color: #fff; border: none; border-radius: 10px; padding: 13px 36px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 15px; font-weight: 700; cursor: pointer; box-shadow: 0 6px 20px rgba(5,150,105,0.3); transition: all 0.25s; }
+  .demo-modal-close:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(5,150,105,0.45); }
+  .demo-modal-close.error-btn { background: linear-gradient(135deg, #e05050, #c0392b); }
+
+  /* ── FOOTER ── */
+  footer { background: var(--navy); border-top: 1px solid var(--border); padding: 64px 5% 32px; color: var(--slate); }
+  .footer-grid { display: grid; grid-template-columns: 2.2fr 1fr 1fr 1fr; gap: 44px; margin-bottom: 44px; }
+  .footer-brand-name { font-family: 'Fraunces', serif; font-weight: 700; font-size: 22px; color: var(--white); margin-bottom: 12px; }
+  .footer-brand-name span { color: var(--gold); }
+  .footer-desc { font-size: 14px; line-height: 1.7; margin-bottom: 20px; }
+  .footer-socials { display: flex; gap: 10px; }
+  .social-btn { width: 36px; height: 36px; border-radius: 8px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; text-decoration: none; color: var(--slate); font-size: 13px; font-weight: 700; transition: all 0.25s; }
+  .social-btn:hover { background: rgba(5,150,105,0.25); border-color: rgba(5,150,105,0.5); color: var(--white); transform: translateY(-3px); }
+  .footer-col h5 { font-size: 13px; font-weight: 700; color: var(--white); margin-bottom: 16px; letter-spacing: 0.04em; text-transform: uppercase; }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .footer-col ul a { color: var(--slate); text-decoration: none; font-size: 14px; transition: all 0.25s; display: inline-block; }
+  .footer-col ul a:hover { color: var(--white); transform: translateX(3px); }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; font-size: 13px; }
+
+  /* ── FADE IN ── */
+  .fade-in { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .fade-in.visible { opacity: 1; transform: none; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 960px) {
+    .hero { grid-template-columns: 1fr; padding-bottom: 60px; }
+    .hero-visual { display: none; }
+    .subject-strip { grid-template-columns: repeat(2,1fr); }
+    .stats-bar { grid-template-columns: repeat(2,1fr); }
+    .hardware-layout { grid-template-columns: 1fr; }
+    .subject-panels > div.active { grid-template-columns: 1fr; }
+    .faq-layout { grid-template-columns: 1fr; }
+    .contact-inner { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .why-stats-row { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 620px) {
+    .subject-strip { grid-template-columns: 1fr 1fr; }
+    .stats-bar { grid-template-columns: 1fr; }
+    .stat-item { border-right: none; border-bottom: 1px solid var(--border); }
+    .stat-item:last-child { border-bottom: none; }
+    .subjects-tabs { grid-template-columns: repeat(2,1fr); }
+    .form-row { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+    .why-stats-row { grid-template-columns: 1fr; }
+    nav { padding: 0 4%; }
+    .nav-links { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+ <!-- Fancy Floating Social Bar -->
+<div style="position: fixed; right: 16px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 8px; z-index: 999;">
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/9372381447" target="_blank" rel="noopener" aria-label="WhatsApp"
+    style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: #25D366; border-radius: 50%; text-decoration: none; box-shadow: 0 4px 15px rgba(37,211,102,0.4); transition: transform 0.2s ease, box-shadow 0.2s ease;"
+    onmouseover="this.style.transform='scale(1.2)'; this.style.boxShadow='0 6px 20px rgba(37,211,102,0.6)'"
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 15px rgba(37,211,102,0.4)'">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="white">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- Facebook -->
+  <a href="https://www.facebook.com/EdugeniusSoftwaresLLP/" target="_blank" rel="noopener" aria-label="Facebook"
+    style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: #1877F2; border-radius: 50%; text-decoration: none; box-shadow: 0 4px 15px rgba(24,119,242,0.4); transition: transform 0.2s ease, box-shadow 0.2s ease;"
+    onmouseover="this.style.transform='scale(1.2)'; this.style.boxShadow='0 6px 20px rgba(24,119,242,0.6)'"
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 15px rgba(24,119,242,0.4)'">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="white">
+      <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.235 2.686.235v2.97h-1.513c-1.491 0-1.956.931-1.956 1.886v2.269h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/>
+    </svg>
+  </a>
+
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/edugenius_softwares/" target="_blank" rel="noopener" aria-label="Instagram"
+    style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); border-radius: 50%; text-decoration: none; box-shadow: 0 4px 15px rgba(220,39,67,0.4); transition: transform 0.2s ease, box-shadow 0.2s ease;"
+    onmouseover="this.style.transform='scale(1.2)'; this.style.boxShadow='0 6px 20px rgba(220,39,67,0.6)'"
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 15px rgba(220,39,67,0.4)'">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="white">
+      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+    </svg>
+  </a>
+
+  <!-- YouTube -->
+  <a href="https://youtube.com/YOURCHANNEL" target="_blank" rel="noopener" aria-label="YouTube"
+    style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: #FF0000; border-radius: 50%; text-decoration: none; box-shadow: 0 4px 15px rgba(255,0,0,0.4); transition: transform 0.2s ease, box-shadow 0.2s ease;"
+    onmouseover="this.style.transform='scale(1.2)'; this.style.boxShadow='0 6px 20px rgba(255,0,0,0.6)'"
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 15px rgba(255,0,0,0.4)'">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="white">
+      <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+    </svg>
+  </a>
+
+
+
+</div>
+<nav>
+  <a class="nav-logo" href="index.html">
+    <div class="nav-logo-mark">
+      <img src="images/edugenius-logo.webp" alt="Edugenius">
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html#products">Products</a></li>
+    <li><a href="index.html#why">Why Us</a></li>
+    <li><a href="index.html#testimonials">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+     <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+  <a class="nav-cta" href="#contact">Get a Demo</a>
+</nav>
+
+<!-- BREADCRUMB -->
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="index.html">Home</a><span>›</span>
+  <a href="index.html#products">Products</a><span>›</span>
+  Interactive 3D Maths &amp; Science Lab
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-glow-1"></div>
+  <div class="hero-glow-2"></div>
+  <div class="hero-grid-lines"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      3D Maths &amp; Science Lab &nbsp;·&nbsp; KG to Class 10
+    </div>
+    <h1>India's Most Immersive<br><em>3D Science Lab</em><br>for Schools</h1>
+    <p>Bring Maths, Physics, Chemistry and Biology to life with stereoscopic 3D — concept videos, virtual practicals, real-life simulations, games and quizzes — for every student from KG to Class 10.</p>
+    <div class="hero-chips">
+      <span class="chip">🔭 3D Projector + Screen + Glasses</span>
+      <span class="chip">📐 Maths · Physics · Chemistry · Biology</span>
+      <span class="chip">🎓 KG to Class 10</span>
+      <span class="chip">📋 All Major Boards</span>
+      <span class="chip">🛡️ 5-Year Warranty</span>
+    </div>
+    <div class="hero-btns">
+      <a class="btn-primary" href="#contact">Request a Free Demo
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a class="btn-outline" href="#content">See What's Inside</a>
+    </div>
+  </div>
+
+  <!-- Lab Visual -->
+  <div class="hero-visual">
+    <div class="lab-frame">
+      <div class="projector-bar">
+        <span class="proj-label">3D PROJECTOR</span>
+        <span class="proj-beam-badge">STEREOSCOPIC 3D</span>
+        <div class="proj-dots">
+          <div class="proj-dot" style="background:#4CAF50"></div>
+          <div class="proj-dot" style="background:#FFC107"></div>
+          <div class="proj-dot" style="background:#f44336"></div>
+        </div>
+      </div>
+      <div class="beam-shape"></div>
+      <div class="lab-screen">
+        <div class="lab-card"><div class="l-ico">⚗️</div><p>Chemistry Practical</p></div>
+        <div class="lab-card"><div class="l-ico">🧬</div><p>Biology Cell</p></div>
+        <div class="lab-card"><div class="l-ico">📐</div><p>Maths Geometry</p></div>
+        <div class="lab-card"><div class="l-ico">⚡</div><p>Physics Circuits</p></div>
+      </div>
+      <div class="glasses-bar">🥽 3D Glasses — Every Student, Same Experience</div>
+    </div>
+  </div>
+</header>
+
+<!-- SUBJECT STRIP -->
+<div class="subject-strip">
+  <div class="subject-tile"><div class="s-ico">📐</div><h3>Mathematics</h3><p>Geometry, Algebra, Mensuration in 3D</p></div>
+  <div class="subject-tile"><div class="s-ico">⚡</div><h3>Physics</h3><p>Forces, Light, Electricity — visualised</p></div>
+  <div class="subject-tile"><div class="s-ico">⚗️</div><h3>Chemistry</h3><p>Molecules, reactions, periodic table</p></div>
+  <div class="subject-tile"><div class="s-ico">🧬</div><h3>Biology</h3><p>Cells, organs, ecosystems in 3D</p></div>
+</div>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-item"><div class="stat-num">900+</div><div class="stat-lbl">Schools with 3D Labs</div></div>
+  <div class="stat-item"><div class="stat-num">KG–10</div><div class="stat-lbl">Full Grade Coverage</div></div>
+  <div class="stat-item"><div class="stat-num">5 Yrs</div><div class="stat-lbl">Hardware Warranty</div></div>
+  <div class="stat-item"><div class="stat-num">4</div><div class="stat-lbl">Core Subjects Covered</div></div>
+</div>
+
+<!-- CONTENT TYPES -->
+<section class="content-section fade-in" id="content">
+  <div class="section-head">
+    <div class="section-label">WHAT'S INSIDE THE SOFTWARE</div>
+    <h2 class="section-title">Six Types of 3D Content — One Powerful Lab</h2>
+    <p class="section-sub">The Edugenius 3D Lab isn't just videos. It's a complete multi-format learning ecosystem built to match the way students actually understand — by seeing, doing, and experiencing.</p>
+  </div>
+  <div class="content-grid">
+
+    <div class="content-card">
+      <span class="content-pill">CORE CONTENT</span>
+      <div class="content-icon-wrap">🎬</div>
+      <h3>Subject Concept Videos</h3>
+      <p>Chapter-by-chapter animated 3D videos that explain every concept clearly. Students watch photosynthesis, a pulley system, or quadratic graphs come alive in three dimensions.</p>
+    </div>
+
+    <div class="content-card">
+      <span class="content-pill">CORE CONTENT</span>
+      <div class="content-icon-wrap">🧪</div>
+      <h3>3D Practicals</h3>
+      <p>Virtual lab practicals replicating real experiments — titrations, dissections, pendulum experiments — safely, repeatably, without the cost or risk of physical setups.</p>
+    </div>
+
+    <div class="content-card">
+      <span class="content-pill">CORE CONTENT</span>
+      <div class="content-icon-wrap">🌍</div>
+      <h3>Real-Life Simulations</h3>
+      <p>Simulations connecting textbook theory to the real world — how a dam works, how the human heart pumps, how a bridge bears load. Abstract concepts become instantly relatable.</p>
+    </div>
+
+    <div class="content-card">
+      <span class="content-pill">ADDITIONAL</span>
+      <div class="content-icon-wrap">🎭</div>
+      <h3>3D Stories</h3>
+      <p>Narrative 3D stories that embed science and maths concepts into compelling story arcs — making even reluctant learners pay attention and remember.</p>
+    </div>
+
+    <div class="content-card">
+      <span class="content-pill">ADDITIONAL</span>
+      <div class="content-icon-wrap">🎮</div>
+      <h3>Interactive Games &amp; Quizzes</h3>
+      <p>Gamified assessments and concept-check quizzes that make revision engaging. Teachers can use these for in-class activities or formative assessment.</p>
+    </div>
+
+    <div class="content-card">
+      <span class="content-pill">ADDITIONAL</span>
+      <div class="content-icon-wrap">🎥</div>
+      <h3>3D Movies &amp; Documentaries</h3>
+      <p>Full-length 3D science documentaries and supplementary films contextualising topics — from the solar system to the periodic table to the human genome.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SUBJECT DEEP DIVE -->
+<section class="subjects-section fade-in" id="subjects">
+  <div class="section-head center">
+    <div class="section-label">SUBJECT COVERAGE</div>
+    <h2 class="section-title">What Students Learn in Each Subject</h2>
+    <p class="section-sub">Every subject is mapped chapter-by-chapter to the curriculum. Click a subject to explore what's covered.</p>
+  </div>
+
+  <div class="subjects-tabs">
+    <div class="subject-tab active" onclick="switchTab('maths',this)"><div class="t-ico">📐</div><h4>Mathematics</h4></div>
+    <div class="subject-tab" onclick="switchTab('physics',this)"><div class="t-ico">⚡</div><h4>Physics</h4></div>
+    <div class="subject-tab" onclick="switchTab('chemistry',this)"><div class="t-ico">⚗️</div><h4>Chemistry</h4></div>
+    <div class="subject-tab" onclick="switchTab('biology',this)"><div class="t-ico">🧬</div><h4>Biology</h4></div>
+  </div>
+
+  <div class="subject-panels">
+    <div id="tab-maths" class="active">
+      <div class="topic-card">
+        <h3>📐 Mathematics — KG to Class 10</h3>
+        <ul class="topic-list">
+          <li>3D shapes: cubes, spheres, cones and complex solids visualised in depth</li>
+          <li>Geometry: angles, triangles, circles and constructions in 3D</li>
+          <li>Algebra: graphs, equations and functions brought to life visually</li>
+          <li>Mensuration: area, volume and surface area with interactive models</li>
+          <li>Number systems, fractions and decimals with animated models</li>
+          <li>Statistics and probability with real-world data simulations</li>
+          <li>Trigonometry: ratios, identities and applications in 3D scenes</li>
+        </ul>
+      </div>
+      <div class="formats-card">
+        <h3>Content Formats for Maths</h3>
+        <div class="format-pills">
+          <span class="format-pill">Concept Videos</span>
+          <span class="format-pill">3D Shape Models</span>
+          <span class="format-pill">Interactive Graphs</span>
+          <span class="format-pill">Quizzes</span>
+          <span class="format-pill">Games</span>
+          <span class="format-pill">2D Supplementary</span>
+        </div>
+        <div class="grade-box">
+          <span class="g-num">KG–10</span>
+          <p>Complete grade-by-grade progression aligned to CBSE, ICSE and State Board syllabi</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-physics">
+      <div class="topic-card">
+        <h3>⚡ Physics — Class 1 to Class 10</h3>
+        <ul class="topic-list">
+          <li>Force, motion and Newton's laws with animated body diagrams</li>
+          <li>Light and optics: reflection, refraction, lenses in 3D ray diagrams</li>
+          <li>Electricity and magnetism: circuit simulations and field visualisations</li>
+          <li>Sound and waves: frequency, amplitude, wave propagation</li>
+          <li>Energy: potential, kinetic, thermal — real-world transfers shown visually</li>
+          <li>Simple machines: pulleys, levers, inclined planes in interactive 3D</li>
+          <li>Pressure, fluids and Archimedes' principle with simulations</li>
+        </ul>
+      </div>
+      <div class="formats-card">
+        <h3>Content Formats for Physics</h3>
+        <div class="format-pills">
+          <span class="format-pill">3D Simulations</span>
+          <span class="format-pill">Virtual Practicals</span>
+          <span class="format-pill">Concept Videos</span>
+          <span class="format-pill">Quizzes</span>
+          <span class="format-pill">Documentaries</span>
+          <span class="format-pill">Real-Life Cases</span>
+        </div>
+        <div class="grade-box">
+          <span class="g-num">1–10</span>
+          <p>Practical-oriented content replacing the need for expensive physical lab equipment</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-chemistry">
+      <div class="topic-card">
+        <h3>⚗️ Chemistry — Class 1 to Class 10</h3>
+        <ul class="topic-list">
+          <li>Atomic structure: electrons, protons, neutrons modelled in 3D</li>
+          <li>The Periodic Table with interactive 3D element exploration</li>
+          <li>Chemical bonding: ionic, covalent, metallic bonds visualised</li>
+          <li>Acids, bases and salts with virtual titration practicals</li>
+          <li>Chemical reactions: combustion, oxidation, displacement in simulation</li>
+          <li>Metals and non-metals: properties and reactivity series</li>
+          <li>Carbon compounds and basic organic chemistry</li>
+        </ul>
+      </div>
+      <div class="formats-card">
+        <h3>Content Formats for Chemistry</h3>
+        <div class="format-pills">
+          <span class="format-pill">Molecule Models</span>
+          <span class="format-pill">Virtual Titrations</span>
+          <span class="format-pill">Reaction Simulations</span>
+          <span class="format-pill">3D Stories</span>
+          <span class="format-pill">Quizzes</span>
+          <span class="format-pill">Concept Videos</span>
+        </div>
+        <div class="grade-box">
+          <span class="g-num">1–10</span>
+          <p>Safe, cost-free virtual chemistry experiments — no chemicals, no equipment needed</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="tab-biology">
+      <div class="topic-card">
+        <h3>🧬 Biology — KG to Class 10</h3>
+        <ul class="topic-list">
+          <li>Cell biology: plant and animal cells in stunning 3D detail</li>
+          <li>Human body systems: skeletal, circulatory, digestive, respiratory</li>
+          <li>Photosynthesis and respiration: step-by-step biochemical animations</li>
+          <li>Genetics: DNA, chromosomes, heredity explained visually</li>
+          <li>Ecosystems and food chains: interactions brought to life</li>
+          <li>Plant biology: root systems, reproduction, growth cycles</li>
+          <li>Microorganisms: bacteria, viruses, fungi in 3D</li>
+        </ul>
+      </div>
+      <div class="formats-card">
+        <h3>Content Formats for Biology</h3>
+        <div class="format-pills">
+          <span class="format-pill">3D Anatomy Models</span>
+          <span class="format-pill">Virtual Dissections</span>
+          <span class="format-pill">Concept Videos</span>
+          <span class="format-pill">3D Movies</span>
+          <span class="format-pill">Quizzes</span>
+          <span class="format-pill">Ecosystem Sims</span>
+        </div>
+        <div class="grade-box">
+          <span class="g-num">KG–10</span>
+          <p>Replaces expensive specimens and dissection kits — fully safe and reusable</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HARDWARE -->
+<section class="hardware-section fade-in" id="hardware">
+  <div class="section-head">
+    <div class="section-label">HARDWARE INCLUDED</div>
+    <h2 class="section-title">Everything Your Lab Needs — Delivered &amp; Installed</h2>
+    <p class="section-sub">Edugenius supplies, installs, and maintains every piece of hardware. Your school just books the class.</p>
+  </div>
+  <div class="hardware-layout">
+    <div class="hw-list">
+      <div class="hw-item">
+        <div class="hw-icon">📽️</div>
+        <div>
+          <h4>3D Projector</h4>
+          <p>High-brightness, classroom-grade 3D projector calibrated for day-use without full blackout. Crisp stereoscopic output for 30–45 students simultaneously.</p>
+        </div>
+      </div>
+      <div class="hw-item">
+        <div class="hw-icon">🖥️</div>
+        <div>
+          <h4>3D Projection Screen</h4>
+          <p>Silver-coated polarised projection screen sized for the classroom. Compatible with passive 3D glasses — no batteries, no charging, no maintenance cost.</p>
+        </div>
+      </div>
+      <div class="hw-item">
+        <div class="hw-icon">🥽</div>
+        <div>
+          <h4>3D Glasses (Class Set)</h4>
+          <p>Passive polarised 3D glasses for every student. Durable, lightweight and reusable — no active electronics, zero running cost per lesson.</p>
+        </div>
+      </div>
+      <div class="hw-item">
+        <div class="hw-icon">⚡</div>
+        <div>
+          <h4>Electrical Fittings &amp; Wiring</h4>
+          <p>All electrical setup, conduit wiring, power points and safety fittings handled by Edugenius engineers — fully compliant with school standards.</p>
+        </div>
+      </div>
+      <div class="hw-item">
+        <div class="hw-icon">🏫</div>
+        <div>
+          <h4>Full Lab Room Setup <span class="hw-optional">OPTIONAL</span></h4>
+          <p>Dedicated 3D Lab space with round tables, seating, blackout arrangements and décor — for schools wanting a standalone immersive science lab.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hw-callout">
+      <h3>Why a Dedicated 3D Lab Changes Everything</h3>
+      <p>Traditional science labs cost lakhs in chemicals, specimens and equipment — and still can't show a student inside a cell or a chemical bond. The Edugenius 3D Lab does all of this, safely, repeatedly, and at a fraction of the cost.</p>
+      <p>One lab setup serves the entire school — every grade, every subject, every year. Under the contractual model, all maintenance and upgrades are handled for you for 5 full years.</p>
+      <div class="hw-stats">
+        <div class="hw-stat">
+          <span class="hw-stat-num">5 Yr</span>
+          <span class="hw-stat-txt">Full hardware warranty on projector and screen under contractual model</span>
+        </div>
+        <div class="hw-stat">
+          <span class="hw-stat-num">∞</span>
+          <span class="hw-stat-txt">Unlimited repeat use — no consumables, no per-experiment cost</span>
+        </div>
+        <div class="hw-stat">
+          <span class="hw-stat-num">0</span>
+          <span class="hw-stat-txt">Chemical or safety hazard — all practicals are completely virtual</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section class="comparison-section fade-in" id="comparison">
+  <div class="section-head center">
+    <div class="section-label">IMPLEMENTATION MODELS</div>
+    <h2 class="section-title">Contractual vs One-Time Purchase</h2>
+    <p class="section-sub">Two clear paths to getting a 3D Lab in your school. The contractual model gives complete, worry-free coverage.</p>
+  </div>
+  <div class="comp-wrap">
+    <table class="comp-table">
+      <thead>
+        <tr>
+          <th style="width:34%">What's Included</th>
+          <th class="hl">Contractual Model <span class="comp-badge">RECOMMENDED</span></th>
+          <th>One-Time Hardware</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Hardware (Projector, Screen, Glasses)</td><td class="hl"><span class="tick">✓</span> End-to-end by Edugenius</td><td>Purchased by school upfront</td></tr>
+        <tr><td>3D Maths &amp; Science Software</td><td class="hl"><span class="tick">✓</span> Included + yearly upgrades</td><td><span class="cross">✗</span> Charged separately</td></tr>
+        <tr><td>Maintenance &amp; Training</td><td class="hl"><span class="tick">✓</span> Fully included</td><td><span class="cross">✗</span> Charged separately</td></tr>
+        <tr><td>Dedicated Person at School</td><td class="hl"><span class="tick">✓</span> Included</td><td><span class="cross">✗</span> Charged separately</td></tr>
+        <tr><td>Engineer Visits &amp; Reports</td><td class="hl"><span class="tick">✓</span> Included</td><td><span class="cross">✗</span> Charged separately</td></tr>
+        <tr><td>Teacher Training</td><td class="hl"><span class="tick">✓</span> Unlimited</td><td>Limited</td></tr>
+        <tr><td>Hardware Warranty</td><td class="hl"><span class="tick">✓</span> 5 Years</td><td>1 Year</td></tr>
+        <tr><td>Software Licence</td><td class="hl"><span class="tick">✓</span> 5 Years included</td><td>5 Years, charged separately</td></tr>
+        <tr><td>Upfront Capital Required</td><td class="hl"><span class="tick">✓</span> None — flexible yearly payments</td><td>Full hardware cost upfront</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- BOARDS -->
+<section class="boards-section fade-in" id="boards">
+  <div class="section-head">
+    <div class="section-label">CURRICULUM ALIGNMENT</div>
+    <h2 class="section-title">Content Aligned to Every Major Board</h2>
+    <p class="section-sub">Teachers can use the 3D Lab from day one — content is ready-mapped to their syllabus, chapter by chapter.</p>
+  </div>
+  <div class="boards-grid">
+    <div class="board-card"><div class="b-ico">🏫</div><h4>CBSE</h4><p>NCERT-aligned, all subjects, all classes</p></div>
+    <div class="board-card"><div class="b-ico">📘</div><h4>ICSE</h4><p>Detailed science coverage, chapter-mapped</p></div>
+    <div class="board-card"><div class="b-ico">🗺️</div><h4>State Boards</h4><p>Maharashtra, Gujarat, Rajasthan, UP, Karnataka &amp; more</p></div>
+    <div class="board-card"><div class="b-ico">🌐</div><h4>IB</h4><p>International Baccalaureate PYP &amp; MYP</p></div>
+    <div class="board-card"><div class="b-ico">🎓</div><h4>Cambridge</h4><p>Cambridge Primary and Lower Secondary</p></div>
+  </div>
+</section>
+
+<!-- WHY 3D -->
+<section class="why-section fade-in">
+  <div class="section-head center">
+    <div class="section-label">WHY 3D LEARNING WORKS</div>
+    <h2 class="section-title">The Science Behind 3D Education</h2>
+    <p class="section-sub">Research consistently shows that three-dimensional, visual learning produces dramatically better recall and comprehension than textbook-based instruction alone.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon">🧠</div>
+      <h4>Deeper Concept Retention</h4>
+      <p>Seeing a concept in 3D activates more areas of the brain. Students who learn with 3D visuals retain information significantly longer after the lesson.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🎯</div>
+      <h4>Difficult Concepts Made Simple</h4>
+      <p>Molecular bonds, electromagnetic fields, geometric solids — notoriously hard to teach from a 2D textbook. 3D makes these click, often in a single class.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🔒</div>
+      <h4>Safe Virtual Experiments</h4>
+      <p>Acid-base reactions, electrical circuits, dissections — all the practicals schools avoid for safety or cost can now be done safely and repeatedly in 3D.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🙌</div>
+      <h4>Every Student Participates</h4>
+      <p>Unlike physical labs where only front-row students see clearly, 3D projection with glasses ensures every student has an equally immersive experience.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">♻️</div>
+      <h4>Zero Recurring Lab Cost</h4>
+      <p>No chemicals to restock, no specimens to replace, no broken equipment. The 3D Lab costs nothing per experiment — unlimited use for every batch, every year.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">📊</div>
+      <h4>Better Board Results</h4>
+      <p>Schools using the Edugenius 3D Lab report measurable improvements in Science and Maths — particularly in diagram-based, practical and application questions.</p>
+    </div>
+  </div>
+
+  <div class="why-stats-row">
+    <div class="why-stat">
+      <div class="why-stat-num">900+</div>
+      <div class="why-stat-lbl">Schools with 3D Labs across India</div>
+    </div>
+    <div class="why-stat">
+      <div class="why-stat-num">KG–10</div>
+      <div class="why-stat-lbl">Unbroken grade coverage</div>
+    </div>
+    <div class="why-stat">
+      <div class="why-stat-num">5 Yrs</div>
+      <div class="why-stat-lbl">Full warranty, all hardware</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section fade-in" id="faq">
+  <div class="section-head">
+    <div class="section-label">FREQUENTLY ASKED QUESTIONS</div>
+    <h2 class="section-title">Everything Schools Ask About the 3D Lab</h2>
+    <p class="section-sub">Answers to the most common questions from principals and science heads.</p>
+  </div>
+  <div class="faq-layout">
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary class="faq-q">What is a 3D Science Lab for schools? <span class="faq-chevron">+</span></summary>
+        <p class="faq-a">A 3D Science Lab is a classroom equipped with a 3D projector, polarised screen, and 3D glasses. When teachers play 3D content — concept videos, virtual practicals, simulations — students see it in three-dimensional depth, exactly like a 3D film, but mapped to their science and maths syllabus. The Edugenius 3D Lab covers Maths, Physics, Chemistry and Biology from KG to Class 10.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">Does the school need a dark room for the 3D projector? <span class="faq-chevron">+</span></summary>
+        <p class="faq-a">Not necessarily. The Edugenius 3D Projector is a high-brightness unit designed for classroom environments. A slightly dimmed room improves the 3D effect, but you do not need a fully blacked-out room. For best results, basic blackout curtains work well — which Edugenius can assist with under the contractual model.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">How many students can use the 3D Lab at once? <span class="faq-chevron">+</span></summary>
+        <p class="faq-a">A standard setup comfortably accommodates one full class of 30–45 students simultaneously. Each student wears passive 3D glasses and experiences the same immersive content from their seat. Schools can schedule different classes across the day to maximise utilisation.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">Is the content already mapped to our school's textbooks? <span class="faq-chevron">+</span></summary>
+        <p class="faq-a">Yes. The 3D content library is mapped chapter-by-chapter to CBSE, ICSE, State Board, IB and Cambridge syllabi. Teachers select their board, class, subject and chapter, and find 3D content ready to use. Yearly updates keep content aligned to any syllabus revisions.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">What if a piece of hardware breaks down? <span class="faq-chevron">+</span></summary>
+        <p class="faq-a">Under the contractual model, all hardware failures — projector lamp, screen damage, glasses replacement — are covered by Edugenius at no extra cost for 5 years. A dedicated Edugenius person at your school logs issues, and an engineer is dispatched for on-site repair. Quarterly health reports are shared with school management.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">Can the 3D Lab replace our physical science lab? <span class="faq-chevron">+</span></summary>
+        <p class="faq-a">The 3D Lab is an excellent complement to — and in many cases a practical replacement for — a traditional wet lab, especially for schools lacking space, budget or safety compliance for physical chemicals. Virtual practicals cover the same curriculum experiments, safely and without consumable cost.</p>
+      </details>
+    </div>
+
+    <div class="seo-box">
+      <h3>3D Maths &amp; Science Labs for Indian Schools — Why Now</h3>
+      <p>India has over 1.5 million schools, yet the majority lack functional science laboratory infrastructure. The National Education Policy 2020 calls for experiential, hands-on and technology-enabled science learning — but building a traditional wet lab costs lakhs and is beyond most schools.</p>
+      <p>The Edugenius 3D Lab brings the complete visual and experimental experience of a world-class science lab to any classroom in India — at a fraction of the cost, with zero running expenses, and with content aligned to every Indian curriculum.</p>
+      <p>Schools in Mumbai, Pune, Delhi, Hyderabad, Bengaluru, Ahmedabad, Jaipur, and across Tier-2 and Tier-3 cities have implemented the 3D Lab and reported stronger student engagement, better board exam performance, and higher parental satisfaction.</p>
+      <p>The contractual model means no heavy upfront investment and no maintenance burden — Edugenius handles everything for five full years.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<div class="contact-wrap" id="contact">
+  <div class="contact-inner">
+    <div class="contact-left">
+      <div class="section-label">BOOK A FREE DEMO</div>
+      <h2 class="section-title">See the 3D Lab in Action at Your School</h2>
+      <p class="section-sub">Our team will bring demo equipment, demonstrate 3D content across Maths and Science, and help you plan the right lab setup — completely free, no strings attached.</p>
+      <div class="contact-info-list">
+        <div class="contact-info-item">
+          <div class="ci-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <span class="ci-text">+91-9326866901 / +91-7045171262</span>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <span class="ci-text">Business@edugenius.in</span>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <span class="ci-text">www.edugenius.in</span>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <span class="ci-text">62A / 66 Maker Tower F, Cuffe Parade, Mumbai – 400005</span>
+        </div>
+      </div>
+    </div>
+
+    <form class="contact-form" action="save-demo.php" method="POST">
+      <h3>Request a Demo — 3D Science Lab</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label>School Name</label>
+          <input type="text" name="school_name" placeholder="Your school name" required>
+        </div>
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" name="person_name" placeholder="Principal / Director" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" name="phone" placeholder="+91 XXXXX XXXXX" required>
+        </div>
+        <div class="form-group">
+          <label>City / State</label>
+          <input type="text" name="city_state" placeholder="Mumbai, Maharashtra">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Board / Curriculum</label>
+          <select name="board">
+            <option>CBSE</option><option>ICSE</option><option>State Board</option>
+            <option>IB</option><option>Cambridge</option><option>Multiple / Not Sure</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Interested In</label>
+          <select name="solution_interest">
+            <option>3D Maths &amp; Science Lab Only</option>
+            <option>3D Lab + Smart Classroom</option>
+            <option>3D Lab + VR Lab</option>
+            <option>Full School EdTech Suite</option>
+          </select>
+        </div>
+      </div>
+       <input type="hidden" name="product_interest" value="Smart Classroom">
+  <div class="form-group">
+    <label>Message (Optional)</label>
+    <textarea name="message" placeholder="Any specific requirements or questions..."></textarea>
+  </div>
+  <div style="display: flex; align-items: center; justify-content: space-between;">
+    <button type="submit" class="form-submit">Send Demo Request →</button>
+    <a href="https://wa.me/919372381447" aria-label="Chat on WhatsApp" target="_blank" rel="noopener">
+      <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="#25D366">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+    </a>
+  </div>
+</form>
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+    <div class="footer-brand-name">
+  <img src="images/edugenius-logo.webp" alt="Edugenius Logo">
+</div>
+      <p class="footer-desc">Transforming schools with future-ready technology. Trusted by 900+ schools across India — from Smart Classrooms to Space Labs.</p>
+  <div class="footer-socials">
+  <a class="social-btn" href="https://www.facebook.com/EdugeniusSoftwaresLLP/" target="_blank" aria-label="Facebook">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+    </svg>
+  </a>
+
+  <a class="social-btn" href="https://www.instagram.com/edugenius_softwares/" target="_blank" aria-label="Instagram">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+    </svg>
+  </a>
+
+  <a class="social-btn" href="https://www.linkedin.com/company/edugenius-softwares-llp" target="_blank" aria-label="LinkedIn">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+      <rect x="2" y="9" width="4" height="12"/>
+      <circle cx="4" cy="4" r="2"/>
+    </svg>
+  </a>
+
+  <a class="social-btn" href="https://www.threads.net/@edugenius_softwares" target="_blank" aria-label="Threads">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.5 12.068c0-3.52.85-6.374 2.495-8.423C5.845 1.341 8.598.16 12.18.136h.014c2.868.018 5.293.981 7.212 2.86 1.87 1.832 2.902 4.326 3.068 7.414l.026.49-.49.025c-.34.017-.68.026-1.02.026-2.394 0-4.246-.633-5.508-1.883-.47-.456-.838-.972-1.103-1.539-.402.48-.878.878-1.415 1.181-1.053.594-2.27.895-3.618.895-1.564 0-2.878-.467-3.8-1.35-.959-.919-1.446-2.22-1.446-3.764 0-1.632.567-2.98 1.638-3.897.996-.851 2.384-1.302 4.02-1.302 1.388 0 2.59.327 3.574.972.826.537 1.46 1.278 1.887 2.202.178-.744.252-1.538.22-2.37l-.01-.286.286-.01c.34-.012.68-.018 1.02-.018.34 0 .676.006 1.008.018l.286.01-.01.285c-.16 4.124-1.61 6.99-4.314 8.52-1.208.682-2.628 1.028-4.22 1.028zm-.012-2.4c2.9.02 5.16-.864 6.718-2.626 1.39-1.572 2.136-3.81 2.224-6.666-.276-.01-.552-.014-.83-.014-.277 0-.554.005-.83.014-.2 3.978-2.176 6.248-5.774 6.248-1.258 0-2.282-.344-2.964-.996-.616-.59-.94-1.418-.94-2.394 0-1.018.348-1.832.976-2.302.55-.415 1.308-.626 2.254-.626.854 0 1.56.19 2.098.566.494.348.814.842.95 1.468.042.196.064.4.064.61 0 .136-.008.27-.024.4.538-.302.94-.74 1.196-1.306.296-.652.446-1.484.446-2.474 0-1.292-.37-2.334-1.1-3.098-.782-.816-1.906-1.23-3.342-1.23-1.236 0-2.228.332-2.952.986-.682.616-1.028 1.498-1.028 2.622 0 1.112.32 1.986.952 2.596.658.634 1.618.956 2.772.956 1.086 0 2.042-.256 2.842-.762l.2-.128.13.198c.286.436.43.934.43 1.482 0 .752-.258 1.396-.766 1.912-.554.564-1.348.85-2.362.85z"/>
+    </svg>
+  </a>
+
+  <a class="social-btn" href="https://wa.me/YOUR_PHONE_NUMBER" target="_blank" aria-label="WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+    </svg>
+  </a>
+</div>
+    </div>
+    <div class="footer-col">
+      <h5>Products</h5>
+      <ul>
+        <li><a href="smart-classroom.html">Smart Classroom</a></li>
+        <li><a href="3d-maths-science-lab.html">3D Science Lab</a></li>
+        <li><a href="e-library-language-lab.html">E-Library &amp; Language Lab</a></li>
+        <li><a href="vr-lab.html">VR Lab</a></li>
+        <li><a href="space-astronomy-lab.html">Space &amp; Astronomy</a></li>
+        <li><a href="aiskill.html">AI Skill Lab</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:+919326866901">+91-9326866901</a></li>
+        <li><a href="mailto:Business@edugenius.in">Business@edugenius.in</a></li>
+        <li><a href="#">Mumbai, India</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Edugenius Softwares LLP. All rights reserved.</span>
+    <span>Made with care for Indian Education</span>
+  </div>
+</footer>
+<script>
+  function switchTab(name, el) {
+    document.querySelectorAll('.subject-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.subject-panels > div').forEach(p => p.classList.remove('active'));
+    el.classList.add('active');
+    document.getElementById('tab-' + name).classList.add('active');
+  }
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  /* Success / Error modal */
+  (function () {
+    const params = new URLSearchParams(window.location.search);
+    const status = params.get('submitted');
+    if (!status) return;
+    history.replaceState(null, '', window.location.pathname + '#contact');
+    const isSuccess = status === '1';
+    const overlay = document.createElement('div');
+    overlay.className = 'demo-overlay';
+    overlay.innerHTML = isSuccess ? `
+      <div class="demo-modal">
+        <div class="demo-modal-icon success">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h2>Demo Request Sent! 🎉</h2>
+        <p>Thank you! Our team will reach out within <strong>24 hours</strong> to schedule your free demo.</p>
+        <div class="demo-modal-details"><strong>What happens next?</strong><br>Our education consultant will call you to understand your school's needs and set up a live demo at your convenience.</div>
+        <button class="demo-modal-close" onclick="this.closest('.demo-overlay').remove()">Got it, thanks! →</button>
+      </div>
+    ` : `
+      <div class="demo-modal">
+        <div class="demo-modal-icon error">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#e05050" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </div>
+        <h2>Something went wrong</h2>
+        <p>Please try again or contact us at <strong>Business@edugenius.in</strong></p>
+        <button class="demo-modal-close error-btn" onclick="this.closest('.demo-overlay').remove()">Try Again</button>
+      </div>
+    `;
+    overlay.addEventListener('click', e => { if (e.target === overlay) overlay.remove(); });
+    document.body.appendChild(overlay);
+  })();
+</script>
+</body>
+</html>

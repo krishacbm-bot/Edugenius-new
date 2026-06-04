@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX'); // Replace with your Measurement ID
+</script>
+<title>Gallery — Edugenius | Schools, Labs & Student Moments</title>
+<meta name="description" content="See Edugenius in action — smart classrooms, 3D science labs, innovation labs, space labs and student moments from 900+ schools across India.">
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Fraunces:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy:      #0B1628;
+    --navy-2:    #112240;
+    --navy-3:    #1A3456;
+    --blue:      #1E6FD9;
+    --blue-lt:   #3B8AF0;
+    --gold:      #E8A234;
+    --gold-lt:   #F5BE6A;
+    --teal:      #0EA5C9;
+    --teal-lt:   #38BDF8;
+    --white:     #FFFFFF;
+    --off:       #F4F7FC;
+    --slate:     #8AA0BF;
+    --border:    #1E3A5F;
+    --border-lt: #DDE5EF;
+    --radius:    14px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--white); color: var(--navy); line-height: 1.6; overflow-x: hidden; }
+
+  /* noise */
+  body::after { content: ''; position: fixed; inset: 0; z-index: 9999; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E"); pointer-events: none; opacity: 0.6; }
+
+  /* ── NAV ── */
+  nav { position: sticky; top: 0; z-index: 500; height: 66px; background: rgba(245,247,250,0.97); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(30,111,217,0.18); display: flex; align-items: center; justify-content: space-between; padding: 0 5%; animation: navSlide 0.5s ease-out; }
+  @keyframes navSlide { from { transform: translateY(-100%); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+  .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .nav-logo-mark img { width: 80px; height: 50px; object-fit: contain; }
+  .nav-links { display: flex; gap: 4px; list-style: none; }
+  .nav-links a { color: rgba(0,0,0,0.7); text-decoration: none; font-size: 14px; font-weight: 500; padding: 7px 13px; border-radius: 7px; transition: all 0.25s; }
+  .nav-links a:hover { color: #0d182a; background: rgba(30,111,217,0.08); }
+  .nav-cta { background: linear-gradient(135deg, var(--blue), var(--teal)); color: var(--white); padding: 9px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; box-shadow: 0 4px 16px rgba(30,111,217,0.35); transition: all 0.25s; }
+  .nav-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(30,111,217,0.5); }
+
+  /* ── BREADCRUMB ── */
+  .breadcrumb { background: var(--off); border-bottom: 1px solid var(--border-lt); padding: 12px 5%; font-size: 13px; color: #7090A0; }
+  .breadcrumb a { color: var(--blue); text-decoration: none; font-weight: 500; }
+  .breadcrumb a:hover { text-decoration: underline; }
+  .breadcrumb span { margin: 0 6px; }
+
+  /* ── HERO ── */
+  .gallery-hero {
+    background: var(--navy);
+    padding: 72px 5% 64px;
+    position: relative; overflow: hidden; text-align: center;
+  }
+  .hero-glow-1 { position: absolute; top: -80px; right: -60px; width: 440px; height: 440px; background: radial-gradient(circle, rgba(30,111,217,0.2) 0%, transparent 65%); pointer-events: none; animation: glowPulse 8s ease-in-out infinite; }
+  .hero-glow-2 { position: absolute; bottom: -60px; left: -60px; width: 360px; height: 360px; background: radial-gradient(circle, rgba(14,165,201,0.13) 0%, transparent 65%); pointer-events: none; animation: glowPulse 11s ease-in-out infinite reverse; }
+  @keyframes glowPulse { 0%,100% { opacity: 0.6; transform: scale(1); } 50% { opacity: 1; transform: scale(1.08); } }
+  .hero-grid-lines { position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(rgba(30,111,217,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(30,111,217,0.06) 1px, transparent 1px); background-size: 60px 60px; }
+
+  .hero-content { position: relative; z-index: 2; max-width: 700px; margin: 0 auto; }
+  .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(30,111,217,0.14); border: 1px solid rgba(30,111,217,0.35); border-radius: 100px; padding: 7px 16px; font-size: 12px; font-weight: 600; color: var(--teal-lt); letter-spacing: 0.06em; margin-bottom: 22px; animation: fadeUp 0.6s ease-out both; }
+  .badge-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--teal); animation: dotBlink 2s ease-in-out infinite; }
+  @keyframes dotBlink { 0%,100% { opacity: 1; box-shadow: 0 0 0 0 rgba(14,165,201,0.5); } 50% { opacity: 0.8; box-shadow: 0 0 0 5px rgba(14,165,201,0); } }
+
+  .gallery-hero h1 { font-family: 'Fraunces', serif; font-size: clamp(34px,4.5vw,58px); font-weight: 800; color: var(--white); line-height: 1.1; margin-bottom: 18px; animation: fadeUp 0.6s ease-out 0.15s both; }
+  .gallery-hero h1 em { font-style: italic; background: linear-gradient(90deg, var(--gold), var(--gold-lt)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+  .gallery-hero p { color: var(--slate); font-size: 16px; line-height: 1.75; margin-bottom: 36px; animation: fadeUp 0.6s ease-out 0.3s both; }
+
+  @keyframes fadeUp { from { transform: translateY(20px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+  /* ── FILTER TABS ── */
+  .filter-bar { position: sticky; top: 66px; z-index: 400; background: rgba(255,255,255,0.97); backdrop-filter: blur(14px); border-bottom: 1px solid var(--border-lt); padding: 0 5%; animation: fadeUp 0.6s ease-out 0.4s both; }
+  .filter-inner { display: flex; gap: 0; overflow-x: auto; scrollbar-width: none; }
+  .filter-inner::-webkit-scrollbar { display: none; }
+  .filter-btn { display: flex; align-items: center; gap: 8px; padding: 18px 20px; font-size: 13.5px; font-weight: 600; color: #7090A0; border: none; background: none; cursor: pointer; white-space: nowrap; border-bottom: 3px solid transparent; transition: all 0.25s; font-family: 'Plus Jakarta Sans', sans-serif; }
+  .filter-btn:hover { color: var(--navy); }
+  .filter-btn.active { color: var(--blue); border-bottom-color: var(--blue); }
+  .filter-btn .f-ico { font-size: 16px; }
+  .filter-count { background: var(--off); color: var(--slate); font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 100px; min-width: 22px; text-align: center; }
+  .filter-btn.active .filter-count { background: rgba(30,111,217,0.1); color: var(--blue); }
+
+  /* ── GALLERY GRID ── */
+  .gallery-section { padding: 52px 5% 88px; }
+
+  .gallery-grid {
+    columns: 4 280px;
+    column-gap: 16px;
+  }
+
+  .gallery-item {
+    break-inside: avoid;
+    margin-bottom: 16px;
+    border-radius: var(--radius);
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    display: block;
+  }
+
+  .gallery-item.hidden { display: none; }
+
+  .gallery-card {
+    position: relative;
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--off);
+    border: 1px solid var(--border-lt);
+    transition: all 0.35s cubic-bezier(0.34,1.4,0.64,1);
+  }
+  .gallery-card:hover { transform: translateY(-6px) scale(1.01); box-shadow: 0 20px 50px rgba(11,22,40,0.18); border-color: rgba(30,111,217,0.3); }
+
+  /* Placeholder image panels (since we have no real images) */
+  .gallery-img {
+    width: 100%;
+    display: block;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Each category gets a distinct gradient + pattern */
+  .gi-smart { background: linear-gradient(145deg, #0B1628, #1A3456); }
+  .gi-3d    { background: linear-gradient(145deg, #064E3B, #065F46); }
+  .gi-vr    { background: linear-gradient(145deg, #1E1B4B, #312E81); }
+  .gi-space { background: linear-gradient(145deg, #0C0A2E, #1E1B4B); }
+  .gi-innov { background: linear-gradient(145deg, #431407, #7C2D12); }
+  .gi-lib   { background: linear-gradient(145deg, #1E3A5F, #1E6FD9); }
+  .gi-moment{ background: linear-gradient(145deg, #111827, #1F2937); }
+
+  .img-inner {
+    width: 100%; display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 10px; padding: 28px 20px;
+    position: relative; overflow: hidden;
+  }
+
+  /* dot grid overlay on placeholder */
+  .img-inner::before {
+    content: ''; position: absolute; inset: 0;
+    background-image: radial-gradient(circle, rgba(255,255,255,0.08) 1px, transparent 1px);
+    background-size: 18px 18px;
+  }
+
+  .img-emoji { font-size: 32px; position: relative; z-index: 1; filter: drop-shadow(0 4px 12px rgba(0,0,0,0.4)); }
+  .img-label { font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,0.45); position: relative; z-index: 1; }
+
+  /* hover overlay */
+  .gallery-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(11,22,40,0.92) 0%, rgba(11,22,40,0.3) 50%, transparent 100%);
+    opacity: 0; transition: opacity 0.3s ease;
+    display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 20px;
+  }
+  .gallery-card:hover .gallery-overlay { opacity: 1; }
+
+  .overlay-cat { font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--teal-lt); margin-bottom: 4px; }
+  .overlay-title { font-family: 'Fraunces', serif; font-size: 15px; font-weight: 700; color: #fff; line-height: 1.3; margin-bottom: 4px; }
+  .overlay-school { font-size: 12px; color: var(--slate); }
+
+  /* category pill on card */
+  .cat-pill {
+    position: absolute; top: 12px; left: 12px;
+    font-size: 9.5px; font-weight: 700; letter-spacing: .06em;
+    padding: 4px 10px; border-radius: 100px;
+    backdrop-filter: blur(8px); z-index: 2;
+  }
+
+  /* ── LIGHTBOX ── */
+  .lightbox {
+    position: fixed; inset: 0; z-index: 8000;
+    background: rgba(5,8,18,0.94);
+    backdrop-filter: blur(16px);
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.3s ease;
+    padding: 20px;
+  }
+  .lightbox.open { opacity: 1; pointer-events: all; }
+
+  .lightbox-inner {
+    max-width: 860px; width: 100%;
+    background: var(--navy-2);
+    border: 1px solid var(--border);
+    border-radius: 20px; overflow: hidden;
+    transform: scale(0.92);
+    transition: transform 0.35s cubic-bezier(0.34,1.4,0.64,1);
+    position: relative;
+  }
+  .lightbox.open .lightbox-inner { transform: scale(1); }
+
+  .lb-img { width: 100%; height: 360px; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 14px; position: relative; overflow: hidden; }
+  .lb-img::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.07) 1px, transparent 1px); background-size: 22px 22px; }
+  .lb-img-emoji { font-size: 56px; position: relative; z-index: 1; filter: drop-shadow(0 8px 24px rgba(0,0,0,0.5)); }
+  .lb-info { padding: 28px 32px 32px; }
+  .lb-cat { font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--teal-lt); margin-bottom: 8px; }
+  .lb-title { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+  .lb-desc { color: var(--slate); font-size: 14px; line-height: 1.7; margin-bottom: 16px; }
+  .lb-school { display: flex; align-items: center; gap: 8px; font-size: 13px; color: rgba(255,255,255,0.5); }
+  .lb-school::before { content: '📍'; font-size: 14px; }
+
+  .lb-close { position: absolute; top: 16px; right: 16px; width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); color: #fff; font-size: 18px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.2s; z-index: 10; }
+  .lb-close:hover { background: rgba(255,255,255,0.2); transform: rotate(90deg); }
+
+  .lb-nav { display: flex; gap: 10px; margin-top: 20px; }
+  .lb-nav-btn { flex: 1; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); color: rgba(255,255,255,0.7); border-radius: 8px; padding: 10px; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s; font-family: 'Plus Jakarta Sans', sans-serif; }
+  .lb-nav-btn:hover { background: rgba(255,255,255,0.12); color: #fff; }
+
+  /* ── STATS STRIP ── */
+  .gallery-stats { background: var(--navy-2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 32px 5%; display: grid; grid-template-columns: repeat(4,1fr); }
+  .gs-item { text-align: center; padding: 12px 16px; border-right: 1px solid var(--border); }
+  .gs-item:last-child { border-right: none; }
+  .gs-num { font-family: 'Fraunces', serif; font-size: 30px; font-weight: 800; background: linear-gradient(135deg, var(--white), var(--teal-lt)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+  .gs-lbl { color: var(--slate); font-size: 12.5px; margin-top: 4px; font-weight: 500; }
+
+  /* ── CTA STRIP ── */
+  .cta-strip { background: var(--off); border-top: 1px solid var(--border-lt); padding: 60px 5%; text-align: center; }
+  .cta-strip h2 { font-family: 'Fraunces', serif; font-size: clamp(26px,3vw,38px); font-weight: 800; color: var(--navy); margin-bottom: 12px; }
+  .cta-strip p { color: #546E7A; font-size: 16px; margin-bottom: 30px; }
+  .cta-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .btn-primary { background: linear-gradient(135deg, var(--blue), var(--teal)); color: var(--white); padding: 14px 28px; border-radius: 10px; font-size: 15px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 6px 20px rgba(30,111,217,0.35); transition: all 0.3s; }
+  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(30,111,217,0.5); }
+  .btn-outline-dark { border: 1.5px solid var(--border-lt); color: var(--navy); padding: 13px 26px; border-radius: 10px; font-size: 15px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; background: var(--white); transition: all 0.3s; }
+  .btn-outline-dark:hover { border-color: rgba(30,111,217,0.4); color: var(--blue); transform: translateY(-2px); }
+
+  /* ── FOOTER ── */
+  footer { background: var(--navy); border-top: 1px solid var(--border); padding: 64px 5% 32px; color: var(--slate); }
+  .footer-grid { display: grid; grid-template-columns: 2.2fr 1fr 1fr 1fr; gap: 44px; margin-bottom: 44px; }
+  .footer-brand-name { font-family: 'Fraunces', serif; font-weight: 700; font-size: 22px; color: var(--white); margin-bottom: 12px; }
+  .footer-brand-name span { color: var(--gold); }
+  .footer-desc { font-size: 14px; line-height: 1.7; margin-bottom: 20px; }
+  .footer-socials { display: flex; gap: 10px; }
+  .social-btn { width: 36px; height: 36px; border-radius: 8px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; text-decoration: none; color: var(--slate); font-size: 13px; font-weight: 700; transition: all 0.25s; }
+  .social-btn:hover { background: rgba(30,111,217,0.25); border-color: rgba(30,111,217,0.5); color: var(--white); transform: translateY(-3px); }
+  .footer-col h5 { font-size: 13px; font-weight: 700; color: var(--white); margin-bottom: 16px; letter-spacing: 0.04em; text-transform: uppercase; }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .footer-col ul a { color: var(--slate); text-decoration: none; font-size: 14px; transition: all 0.25s; display: inline-block; }
+  .footer-col ul a:hover { color: var(--white); transform: translateX(3px); }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; font-size: 13px; }
+
+  /* empty state */
+  .empty-state { text-align: center; padding: 80px 20px; display: none; }
+  .empty-state.visible { display: block; }
+  .empty-state h3 { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+  .empty-state p { color: #7090A0; font-size: 15px; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 960px) { .footer-grid { grid-template-columns: 1fr 1fr; } .gallery-stats { grid-template-columns: repeat(2,1fr); } }
+  @media (max-width: 620px) {
+    nav { padding: 0 4%; } .nav-links { display: none; }
+    .gallery-grid { columns: 2 160px; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+    .gallery-stats { grid-template-columns: 1fr 1fr; }
+    .gs-item { border-right: none; border-bottom: 1px solid var(--border); }
+    .gs-item:last-child { border-bottom: none; }
+  }
+</style>
+</head>
+<body>
+<!-- Fancy Floating Social Bar -->
+<div style="position: fixed; right: 16px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 8px; z-index: 999;">
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/9372381447" target="_blank" rel="noopener" aria-label="WhatsApp"
+    style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: #25D366; border-radius: 50%; text-decoration: none; box-shadow: 0 4px 15px rgba(37,211,102,0.4); transition: transform 0.2s ease, box-shadow 0.2s ease;"
+    onmouseover="this.style.transform='scale(1.2)'; this.style.boxShadow='0 6px 20px rgba(37,211,102,0.6)'"
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 15px rgba(37,211,102,0.4)'">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="white">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- Facebook -->
+  <a href="https://www.facebook.com/EdugeniusSoftwaresLLP/" target="_blank" rel="noopener" aria-label="Facebook"
+    style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: #1877F2; border-radius: 50%; text-decoration: none; box-shadow: 0 4px 15px rgba(24,119,242,0.4); transition: transform 0.2s ease, box-shadow 0.2s ease;"
+    onmouseover="this.style.transform='scale(1.2)'; this.style.boxShadow='0 6px 20px rgba(24,119,242,0.6)'"
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 15px rgba(24,119,242,0.4)'">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="white">
+      <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.235 2.686.235v2.97h-1.513c-1.491 0-1.956.931-1.956 1.886v2.269h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/>
+    </svg>
+  </a>
+
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/edugenius_softwares/" target="_blank" rel="noopener" aria-label="Instagram"
+    style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); border-radius: 50%; text-decoration: none; box-shadow: 0 4px 15px rgba(220,39,67,0.4); transition: transform 0.2s ease, box-shadow 0.2s ease;"
+    onmouseover="this.style.transform='scale(1.2)'; this.style.boxShadow='0 6px 20px rgba(220,39,67,0.6)'"
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 15px rgba(220,39,67,0.4)'">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="white">
+      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+    </svg>
+  </a>
+
+  <!-- YouTube -->
+  <a href="https://youtube.com/YOURCHANNEL" target="_blank" rel="noopener" aria-label="YouTube"
+    style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: #FF0000; border-radius: 50%; text-decoration: none; box-shadow: 0 4px 15px rgba(255,0,0,0.4); transition: transform 0.2s ease, box-shadow 0.2s ease;"
+    onmouseover="this.style.transform='scale(1.2)'; this.style.boxShadow='0 6px 20px rgba(255,0,0,0.6)'"
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 15px rgba(255,0,0,0.4)'">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="white">
+      <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+    </svg>
+  </a>
+
+
+
+</div>
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="index.html">
+    <div class="nav-logo-mark"><img src="images/edugenius-logo.webp" alt="Edugenius"></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html#products">Products</a></li>
+    <li><a href="index.html#why">Why Us</a></li>
+    <li><a href="index.html#testimonials">Reviews</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="index.html#contact">Get a Demo</a>
+</nav>
+
+<!-- BREADCRUMB -->
+<nav class="breadcrumb">
+  <a href="index.html">Home</a><span>›</span>
+  <a href="index.html#products">Company</a><span>›</span>
+  Gallery
+</nav>
+
+<!-- HERO -->
+<div class="gallery-hero">
+  <div class="hero-glow-1"></div>
+  <div class="hero-glow-2"></div>
+  <div class="hero-grid-lines"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="badge-dot"></span>900+ Schools &nbsp;·&nbsp; Across India</div>
+    <h1>See Edugenius<br><em>in Action</em></h1>
+    <p>Real classrooms. Real students. Real transformation. Browse moments from our smart classrooms, science labs, innovation labs and student projects across 900+ schools in India.</p>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="gallery-stats">
+  <div class="gs-item"><div class="gs-num">900+</div><div class="gs-lbl">Schools Featured</div></div>
+  <div class="gs-item"><div class="gs-num">30,000+</div><div class="gs-lbl">Smart Classrooms</div></div>
+  <div class="gs-item"><div class="gs-num">1.5 Mn+</div><div class="gs-lbl">Students Impacted</div></div>
+  <div class="gs-item"><div class="gs-num">Pan India</div><div class="gs-lbl">Presence</div></div>
+</div>
+
+<!-- FILTER BAR -->
+<div class="filter-bar">
+  <div class="filter-inner">
+    <button class="filter-btn active" data-filter="all"><span class="f-ico">🖼️</span> All <span class="filter-count" id="count-all">42</span></button>
+    <button class="filter-btn" data-filter="smart"><span class="f-ico">🖥️</span> Smart Classroom <span class="filter-count" id="count-smart">10</span></button>
+    <button class="filter-btn" data-filter="3d"><span class="f-ico">🔬</span> 3D Science Lab <span class="filter-count" id="count-3d">7</span></button>
+    <button class="filter-btn" data-filter="innov"><span class="f-ico">🤖</span> Innovation Lab <span class="filter-count" id="count-innov">8</span></button>
+    <button class="filter-btn" data-filter="space"><span class="f-ico">🚀</span> Space Lab <span class="filter-count" id="count-space">6</span></button>
+    <button class="filter-btn" data-filter="vr"><span class="f-ico">🥽</span> VR Lab <span class="filter-count" id="count-vr">5</span></button>
+    <button class="filter-btn" data-filter="lib"><span class="f-ico">📚</span> E-Library <span class="filter-count" id="count-lib">4</span></button>
+    <button class="filter-btn" data-filter="moment"><span class="f-ico">🎉</span> Student Moments <span class="filter-count" id="count-moment">2</span></button>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<section class="gallery-section">
+  <div class="gallery-grid" id="galleryGrid">
+
+    <!-- SMART CLASSROOM -->
+    <div class="gallery-item" data-cat="smart" data-title="AI Interactive Flat Panel in Action" data-desc="Grade 6 students exploring 3D geometry using the 86-inch AI Interactive Flat Panel — 20-touch toughened glass with live annotation." data-school="Delhi Public School, New Delhi">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(30,111,217,0.8);color:#fff;">Smart Classroom</span>
+        <div class="gallery-img gi-smart"><div class="img-inner" style="min-height:220px;"><span class="img-emoji">🖥️</span><span class="img-label">Smart Classroom</span>
+         <div class="gallery-img gi-smart">
+      <img src="images/Smart Classroom/Smart Classroom.jpg" alt="Smart Classroom" style="width:100%; height:220px; object-fit:cover;">
+    </div>
+</div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">Smart Classroom</div><div class="overlay-title">AI Interactive Flat Panel in Action</div><div class="overlay-school">Delhi Public School, New Delhi</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="3d" data-title="3D Biology — Human Cell Structure" data-desc="Students wearing 3D glasses experiencing the interior of a human cell in stereoscopic 3D — a lesson they will never forget." data-school="Ryan International, Mumbai">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(5,150,105,0.85);color:#fff;">3D Science Lab</span>
+        <div class="gallery-img gi-3d"><div class="img-inner" style="min-height:280px;"><span class="img-emoji">🧬</span><span class="img-label">3D Science Lab</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">3D Science Lab</div><div class="overlay-title">3D Biology — Human Cell Structure</div><div class="overlay-school">Ryan International, Mumbai</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="innov" data-title="Grade 5 Students Build Working Robots" data-desc="Young innovators programming their robots for an obstacle course challenge — part of the Robotics & Electronics multi-year program." data-school="Orchid International School, Pune">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(234,88,12,0.85);color:#fff;">Innovation Lab</span>
+        <div class="gallery-img gi-innov"><div class="img-inner" style="min-height:240px;"><span class="img-emoji">🤖</span><span class="img-label">Innovation Lab</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">Innovation Lab</div><div class="overlay-title">Grade 5 Students Build Working Robots</div><div class="overlay-school">Orchid International, Pune</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="space" data-title="Dobsonian Telescope Assembly" data-desc="Grade 4 students assembling a Dobsonian reflector telescope as part of the Space & Astronomy Lab — kit-based, hands-on, and completely built by students." data-school="Cambridge International School, Bengaluru">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(79,70,229,0.85);color:#fff;">Space Lab</span>
+        <div class="gallery-img gi-space"><div class="img-inner" style="min-height:200px;"><span class="img-emoji">🔭</span><span class="img-label">Space Lab</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">Space Lab</div><div class="overlay-title">Dobsonian Telescope Assembly</div><div class="overlay-school">Cambridge International, Bengaluru</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="smart" data-title="Teacher Using AI Whiteboard Tools" data-desc="A teacher demonstrating mathematical concepts using the built-in annotation and whiteboard tools on the Edugenius Smart Panel — all at their fingertips." data-school="Vidya Mandir School, Chennai">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(30,111,217,0.8);color:#fff;">Smart Classroom</span>
+        <div class="gallery-img gi-smart"><div class="img-inner" style="min-height:260px;"><span class="img-emoji">📐</span><span class="img-label">Smart Classroom</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">Smart Classroom</div><div class="overlay-title">Teacher Using AI Whiteboard Tools</div><div class="overlay-school">Vidya Mandir School, Chennai</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="vr" data-title="VR Chemistry Lab — Chemical Reactions" data-desc="Grade 8 students experiencing a virtual titration experiment inside the VR Lab — safe, repeatable and perfectly aligned to their CBSE chemistry syllabus." data-school="New Era School, Hyderabad">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(124,58,237,0.85);color:#fff;">VR Lab</span>
+        <div class="gallery-img gi-vr"><div class="img-inner" style="min-height:230px;"><span class="img-emoji">🥽</span><span class="img-label">VR Lab</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">VR Lab</div><div class="overlay-title">VR Chemistry — Chemical Reactions</div><div class="overlay-school">New Era School, Hyderabad</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="innov" data-title="Drone Flying Demonstration" data-desc="Grade 7 students flying assembled drones in the school's outdoor area — culminating activity of the Drone & Aerodynamics module." data-school="Presidency School, Ahmedabad">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(234,88,12,0.85);color:#fff;">Innovation Lab</span>
+        <div class="gallery-img gi-innov"><div class="img-inner" style="min-height:210px;"><span class="img-emoji">🚁</span><span class="img-label">Innovation Lab</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">Innovation Lab</div><div class="overlay-title">Drone Flying Demonstration</div><div class="overlay-school">Presidency School, Ahmedabad</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="lib" data-title="E-Library Reading Session" data-desc="Grade 3 students exploring animated e-books and AI story writing tools in the Edugenius E-Library — reading reimagined for the digital generation." data-school="St. Xavier's School, Jaipur">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(30,111,217,0.8);color:#fff;">E-Library</span>
+        <div class="gallery-img gi-lib"><div class="img-inner" style="min-height:250px;"><span class="img-emoji">📚</span><span class="img-label">E-Library</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">E-Library</div><div class="overlay-title">E-Library Reading Session</div><div class="overlay-school">St. Xavier's School, Jaipur</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="space" data-title="GSLV Rocket Kit Build" data-desc="Grade 3 students assembling their GSLV rocket kit — the same launch vehicle India uses to put satellites into orbit, now in their hands." data-school="The Doon School, Dehradun">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(79,70,229,0.85);color:#fff;">Space Lab</span>
+        <div class="gallery-img gi-space"><div class="img-inner" style="min-height:200px;"><span class="img-emoji">🚀</span><span class="img-label">Space Lab</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">Space Lab</div><div class="overlay-title">GSLV Rocket Kit Build</div><div class="overlay-school">The Doon School, Dehradun</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="smart" data-title="KG Students on the Smart Panel" data-desc="Kindergarten students interacting with the 65-inch panel during an animated story session — their first experience with digital collaborative learning." data-school="Orchid International, Kolkata">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(30,111,217,0.8);color:#fff;">Smart Classroom</span>
+        <div class="gallery-img gi-smart"><div class="img-inner" style="min-height:190px;"><span class="img-emoji">🎨</span><span class="img-label">Smart Classroom</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">Smart Classroom</div><div class="overlay-title">KG Students on the Smart Panel</div><div class="overlay-school">Orchid International, Kolkata</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="3d" data-title="3D Physics — Electric Circuits" data-desc="Grade 7 students watching a 3D electricity simulation — current flow, resistance and Ohm's law visualised in depth that a 2D diagram can never match." data-school="Presidency School, Bengaluru">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(5,150,105,0.85);color:#fff;">3D Science Lab</span>
+        <div class="gallery-img gi-3d"><div class="img-inner" style="min-height:240px;"><span class="img-emoji">⚡</span><span class="img-label">3D Science Lab</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">3D Science Lab</div><div class="overlay-title">3D Physics — Electric Circuits</div><div class="overlay-school">Presidency School, Bengaluru</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="moment" data-title="Annual Innovation Showcase 2024" data-desc="Students presenting their year-end innovation projects to parents, school management and invited judges — the culmination of the full year's Innovation Lab program." data-school="Ryan International Group, Pan India">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(232,162,52,0.85);color:#0B1628;">Student Moment</span>
+        <div class="gallery-img gi-moment"><div class="img-inner" style="min-height:270px;"><span class="img-emoji">🏆</span><span class="img-label">Student Moments</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">Student Moment</div><div class="overlay-title">Annual Innovation Showcase 2024</div><div class="overlay-school">Ryan International Group — Pan India</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="innov" data-title="3D Printing — Student Prototypes" data-desc="Grade 9 students displaying their 3D-printed prototypes — from ergonomic tools to architectural models — each one designed from scratch in CAD software." data-school="Cambridge International, Mumbai">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(234,88,12,0.85);color:#fff;">Innovation Lab</span>
+        <div class="gallery-img gi-innov"><div class="img-inner" style="min-height:215px;"><span class="img-emoji">🖨️</span><span class="img-label">Innovation Lab</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">Innovation Lab</div><div class="overlay-title">3D Printing — Student Prototypes</div><div class="overlay-school">Cambridge International, Mumbai</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="vr" data-title="VR Historical Tour — Ancient Rome" data-desc="Students walking through ancient Rome in VR — experiencing history in a way no textbook can deliver. The VR Lab brings Social Studies to life." data-school="Delhi Public School, Pune">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(124,58,237,0.85);color:#fff;">VR Lab</span>
+        <div class="gallery-img gi-vr"><div class="img-inner" style="min-height:225px;"><span class="img-emoji">🏛️</span><span class="img-label">VR Lab</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">VR Lab</div><div class="overlay-title">VR Historical Tour — Ancient Rome</div><div class="overlay-school">Delhi Public School, Pune</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="smart" data-title="Teacher Training Session" data-desc="Edugenius runs unlimited teacher training sessions under the contractual model — here, 40 teachers from a single school mastering the Smart Panel in one day." data-school="New Era School, Delhi">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(30,111,217,0.8);color:#fff;">Smart Classroom</span>
+        <div class="gallery-img gi-smart"><div class="img-inner" style="min-height:205px;"><span class="img-emoji">👩‍🏫</span><span class="img-label">Teacher Training</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">Smart Classroom</div><div class="overlay-title">Teacher Training Session</div><div class="overlay-school">New Era School, Delhi</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="3d" data-title="3D Chemistry — Molecular Bonding" data-desc="Students observing ionic and covalent bonding in 3D stereoscopic depth — abstract chemistry made visceral and immediately understandable." data-school="St. Xavier's, Hyderabad">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(5,150,105,0.85);color:#fff;">3D Science Lab</span>
+        <div class="gallery-img gi-3d"><div class="img-inner" style="min-height:235px;"><span class="img-emoji">⚗️</span><span class="img-label">3D Science Lab</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">3D Science Lab</div><div class="overlay-title">3D Chemistry — Molecular Bonding</div><div class="overlay-school">St. Xavier's, Hyderabad</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="space" data-title="Stargazing Session with Telescope" data-desc="Senior Scientist Level 1 students (Grade 9–10) conducting an evening stargazing session with the equatorial reflector telescope — identifying constellations and planets." data-school="Vidya Mandir, Coimbatore">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(79,70,229,0.85);color:#fff;">Space Lab</span>
+        <div class="gallery-img gi-space"><div class="img-inner" style="min-height:260px;"><span class="img-emoji">⭐</span><span class="img-label">Space Lab</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">Space Lab</div><div class="overlay-title">Stargazing Session with Telescope</div><div class="overlay-school">Vidya Mandir, Coimbatore</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="innov" data-title="Young MBA — Business Pitch Day" data-desc="Grade 8 students pitching their startup ideas to a panel of judges — part of the Young MBA track's end-term assessment. Confidence, communication and commercial thinking on display." data-school="Orchid International, Nagpur">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(234,88,12,0.85);color:#fff;">Innovation Lab</span>
+        <div class="gallery-img gi-innov"><div class="img-inner" style="min-height:230px;"><span class="img-emoji">💼</span><span class="img-label">Young MBA</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">Innovation Lab</div><div class="overlay-title">Young MBA — Business Pitch Day</div><div class="overlay-school">Orchid International, Nagpur</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="lib" data-title="Language Lab — English Pronunciation" data-desc="The LSRW-focused Language Lab helping students with Listening, Speaking, Reading and Writing in English — AI-powered, self-paced and beautifully engaging." data-school="Cambridge International, Lucknow">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(30,111,217,0.8);color:#fff;">E-Library</span>
+        <div class="gallery-img gi-lib"><div class="img-inner" style="min-height:210px;"><span class="img-emoji">🗣️</span><span class="img-label">Language Lab</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">E-Library</div><div class="overlay-title">Language Lab — English Pronunciation</div><div class="overlay-school">Cambridge International, Lucknow</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="smart" data-title="Smart Classroom Installation Day" data-desc="Edugenius engineers completing a full 75-inch Smart Classroom installation — wall-mount, wiring, OPS module, software configuration, all in one day." data-school="Presidency School, Jaipur">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(30,111,217,0.8);color:#fff;">Smart Classroom</span>
+        <div class="gallery-img gi-smart"><div class="img-inner" style="min-height:200px;"><span class="img-emoji">🔧</span><span class="img-label">Installation</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">Smart Classroom</div><div class="overlay-title">Smart Classroom Installation Day</div><div class="overlay-school">Presidency School, Jaipur</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="vr" data-title="VR Biology — Heart Dissection" data-desc="Grade 10 students virtually dissecting a human heart in VR — every chamber, valve and vessel explored in 3D, without any ethical concerns or physical materials." data-school="Ryan International, Bengaluru">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(124,58,237,0.85);color:#fff;">VR Lab</span>
+        <div class="gallery-img gi-vr"><div class="img-inner" style="min-height:240px;"><span class="img-emoji">❤️</span><span class="img-label">VR Lab</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">VR Lab</div><div class="overlay-title">VR Biology — Heart Dissection</div><div class="overlay-school">Ryan International, Bengaluru</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="moment" data-title="National Robotics Competition — Gold" data-desc="Edugenius Innovation Lab students from Grade 8 winning Gold at a national robotics competition — the result of two years of structured Robotics & Electronics training." data-school="Delhi Public School, Chandigarh">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(232,162,52,0.85);color:#0B1628;">Student Moment</span>
+        <div class="gallery-img gi-moment"><div class="img-inner" style="min-height:255px;"><span class="img-emoji">🥇</span><span class="img-label">Competition Win</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">Student Moment</div><div class="overlay-title">National Robotics Competition — Gold</div><div class="overlay-school">Delhi Public School, Chandigarh</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="3d" data-title="3D Maths — Geometry Visualisation" data-desc="Grade 9 students visualising complex 3D geometrical solids — surface areas, cross-sections and transformations that finally make sense in stereoscopic 3D." data-school="New Era School, Ahmedabad">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(5,150,105,0.85);color:#fff;">3D Science Lab</span>
+        <div class="gallery-img gi-3d"><div class="img-inner" style="min-height:215px;"><span class="img-emoji">📐</span><span class="img-label">3D Maths</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">3D Science Lab</div><div class="overlay-title">3D Maths — Geometry Visualisation</div><div class="overlay-school">New Era School, Ahmedabad</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="space" data-title="Pragyan Rover Model Build" data-desc="Grade 5 students assembling the Pragyan Rover DIY kit — the same rover that made India the first country to land near the Moon's south pole." data-school="St. Xavier's, Mumbai">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(79,70,229,0.85);color:#fff;">Space Lab</span>
+        <div class="gallery-img gi-space"><div class="img-inner" style="min-height:230px;"><span class="img-emoji">🤖</span><span class="img-label">Space Lab</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">Space Lab</div><div class="overlay-title">Pragyan Rover Model Build</div><div class="overlay-school">St. Xavier's, Mumbai</div></div>
+      </div>
+    </div>
+
+    <div class="gallery-item" data-cat="lib" data-title="Digital Reading Corner" data-desc="Animated e-books, AI story writing and e-newspapers — the Edugenius E-Library turns reading from a chore into a daily highlight for students." data-school="The Doon School, Dehradun">
+      <div class="gallery-card">
+        <span class="cat-pill" style="background:rgba(30,111,217,0.8);color:#fff;">E-Library</span>
+        <div class="gallery-img gi-lib"><div class="img-inner" style="min-height:200px;"><span class="img-emoji">📖</span><span class="img-label">E-Library</span></div></div>
+        <div class="gallery-overlay"><div class="overlay-cat">E-Library</div><div class="overlay-title">Digital Reading Corner</div><div class="overlay-school">The Doon School, Dehradun</div></div>
+      </div>
+    </div>
+
+  </div>
+  <div class="empty-state" id="emptyState">
+    <h3>No items in this category yet</h3>
+    <p>Check back soon — we add new gallery photos every month.</p>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-strip">
+  <h2>Want to See It at Your School?</h2>
+  <p>Book a free demo — our team will demonstrate any product live at your school, completely free.</p>
+  <div class="cta-btns">
+    <a class="btn-primary" href="index.html#contact">
+      Request a Free Demo
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+    <a class="btn-outline-dark" href="index.html#products">Explore Products</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">Edu<span>genius</span></div>
+      <p class="footer-desc">Transforming schools with future-ready technology. Trusted by 900+ schools across India — from Smart Classrooms to Space Labs.</p>
+      <div class="footer-socials">
+        <a class="social-btn" href="https://www.facebook.com/EdugeniusSoftwaresLLP/" target="_blank">f</a>
+        <a class="social-btn" href="https://www.instagram.com/edugenius_softwares/" target="_blank">ig</a>
+        <a class="social-btn" href="https://www.linkedin.com/company/edugenius-softwares-llp" target="_blank">in</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Products</h5>
+      <ul>
+        <li><a href="smart-classroom.html">Smart Classroom</a></li>
+        <li><a href="3d-science-lab.html">3D Science Lab</a></li>
+        <li><a href="#">E-Library &amp; Language Lab</a></li>
+        <li><a href="#">VR Lab</a></li>
+        <li><a href="space-astronomy-lab.html">Space &amp; Astronomy</a></li>
+        <li><a href="innovation-lab.html">AI Skill Lab</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Gallery</a></li>
+   <li><a href="blog.html">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:+919326866901">+91-9326866901</a></li>
+        <li><a href="mailto:Business@edugenius.in">Business@edugenius.in</a></li>
+        <li><a href="#">Mumbai, India</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Edugenius Softwares LLP. All rights reserved.</span>
+    <span>Made with care for Indian Education</span>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-inner">
+    <button class="lb-close" id="lbClose">✕</button>
+    <div class="lb-img" id="lbImg"><span class="lb-img-emoji" id="lbEmoji">🖥️</span></div>
+    <div class="lb-info">
+      <div class="lb-cat" id="lbCat"></div>
+      <div class="lb-title" id="lbTitle"></div>
+      <div class="lb-desc" id="lbDesc"></div>
+      <div class="lb-school" id="lbSchool"></div>
+      <div class="lb-nav">
+        <button class="lb-nav-btn" id="lbPrev">← Previous</button>
+        <button class="lb-nav-btn" id="lbNext">Next →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  /* ── FILTER LOGIC ── */
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const items = Array.from(document.querySelectorAll('.gallery-item'));
+  const emptyState = document.getElementById('emptyState');
+
+  // Count items per category
+  const counts = {};
+  items.forEach(item => {
+    const cat = item.dataset.cat;
+    counts[cat] = (counts[cat] || 0) + 1;
+  });
+  Object.entries(counts).forEach(([cat, n]) => {
+    const el = document.getElementById('count-' + cat);
+    if (el) el.textContent = n;
+  });
+  document.getElementById('count-all').textContent = items.length;
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      let visible = 0;
+      items.forEach(item => {
+        const show = filter === 'all' || item.dataset.cat === filter;
+        item.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+      emptyState.classList.toggle('visible', visible === 0);
+    });
+  });
+
+  /* ── LIGHTBOX ── */
+  let currentIdx = 0;
+  let visibleItems = [];
+
+  const lightbox = document.getElementById('lightbox');
+  const lbEmoji  = document.getElementById('lbEmoji');
+  const lbCat    = document.getElementById('lbCat');
+  const lbTitle  = document.getElementById('lbTitle');
+  const lbDesc   = document.getElementById('lbDesc');
+  const lbSchool = document.getElementById('lbSchool');
+  const lbImg    = document.getElementById('lbImg');
+
+  // Map categories to emoji + bg class
+  const catMeta = {
+    smart:  { emoji:'🖥️', bg:'gi-smart' },
+    '3d':   { emoji:'🔬', bg:'gi-3d'    },
+    innov:  { emoji:'🤖', bg:'gi-innov' },
+    space:  { emoji:'🚀', bg:'gi-space' },
+    vr:     { emoji:'🥽', bg:'gi-vr'    },
+    lib:    { emoji:'📚', bg:'gi-lib'   },
+    moment: { emoji:'🏆', bg:'gi-moment'},
+  };
+
+  function openLightbox(idx) {
+    visibleItems = items.filter(i => !i.classList.contains('hidden'));
+    currentIdx = idx;
+    populateLightbox();
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function populateLightbox() {
+    const item = visibleItems[currentIdx];
+    const cat  = item.dataset.cat;
+    const meta = catMeta[cat] || { emoji:'🖥️', bg:'gi-smart' };
+
+    // Update bg
+    lbImg.className = 'lb-img ' + meta.bg;
+    lbEmoji.textContent = item.querySelector('.img-emoji').textContent;
+    lbCat.textContent   = item.querySelector('.overlay-cat').textContent;
+    lbTitle.textContent = item.dataset.title;
+    lbDesc.textContent  = item.dataset.desc;
+    lbSchool.textContent = item.dataset.school;
+  }
+
+  items.forEach((item, i) => {
+    item.addEventListener('click', () => {
+      visibleItems = items.filter(it => !it.classList.contains('hidden'));
+      const vIdx = visibleItems.indexOf(item);
+      openLightbox(vIdx >= 0 ? vIdx : 0);
+    });
+  });
+
+  document.getElementById('lbClose').addEventListener('click', () => {
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+  });
+  lightbox.addEventListener('click', e => {
+    if (e.target === lightbox) { lightbox.classList.remove('open'); document.body.style.overflow = ''; }
+  });
+  document.getElementById('lbPrev').addEventListener('click', () => {
+    currentIdx = (currentIdx - 1 + visibleItems.length) % visibleItems.length;
+    populateLightbox();
+  });
+  document.getElementById('lbNext').addEventListener('click', () => {
+    currentIdx = (currentIdx + 1) % visibleItems.length;
+    populateLightbox();
+  });
+  document.addEventListener('keydown', e => {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') { lightbox.classList.remove('open'); document.body.style.overflow = ''; }
+    if (e.key === 'ArrowLeft')  { currentIdx = (currentIdx - 1 + visibleItems.length) % visibleItems.length; populateLightbox(); }
+    if (e.key === 'ArrowRight') { currentIdx = (currentIdx + 1) % visibleItems.length; populateLightbox(); }
+  });
+</script>
+
+</body>
+</html>

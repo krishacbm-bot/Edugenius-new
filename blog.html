@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX'); // Replace with your Measurement ID
+</script>
+<title>Blog — Edugenius | EdTech Insights for Indian Schools</title>
+<meta name="description" content="Insights, guides and stories on EdTech, smart classrooms, AI in education, STEM labs and school innovation from Edugenius — trusted by 900+ schools across India.">
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Fraunces:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy:      #0B1628;
+    --navy-2:    #112240;
+    --navy-3:    #1A3456;
+    --blue:      #1E6FD9;
+    --blue-lt:   #3B8AF0;
+    --gold:      #E8A234;
+    --gold-lt:   #F5BE6A;
+    --teal:      #0EA5C9;
+    --teal-lt:   #38BDF8;
+    --white:     #FFFFFF;
+    --off:       #F4F7FC;
+    --slate:     #8AA0BF;
+    --border:    #1E3A5F;
+    --border-lt: #DDE5EF;
+    --radius:    14px;
+    --text-body: #3A4F60;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--white); color: var(--navy); line-height: 1.6; overflow-x: hidden; }
+
+  body::after { content: ''; position: fixed; inset: 0; z-index: 9999; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E"); pointer-events: none; opacity: 0.6; }
+
+  /* ── NAV ── */
+  nav { position: sticky; top: 0; z-index: 500; height: 66px; background: rgba(245,247,250,0.97); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(30,111,217,0.18); display: flex; align-items: center; justify-content: space-between; padding: 0 5%; animation: navSlide 0.5s ease-out; }
+  @keyframes navSlide { from { transform: translateY(-100%); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+  .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .nav-logo-mark img { width: 80px; height: 50px; object-fit: contain; }
+  .nav-links { display: flex; gap: 4px; list-style: none; }
+  .nav-links a { color: rgba(0,0,0,0.7); text-decoration: none; font-size: 14px; font-weight: 500; padding: 7px 13px; border-radius: 7px; transition: all 0.25s; }
+  .nav-links a:hover { color: #0d182a; background: rgba(30,111,217,0.08); }
+  .nav-cta { background: linear-gradient(135deg, var(--blue), var(--teal)); color: var(--white); padding: 9px 20px; border-radius: 8px; font-size: 14px; font-weight: 600; text-decoration: none; box-shadow: 0 4px 16px rgba(30,111,217,0.35); transition: all 0.25s; }
+  .nav-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(30,111,217,0.5); }
+
+  /* ── BREADCRUMB ── */
+  .breadcrumb { background: var(--off); border-bottom: 1px solid var(--border-lt); padding: 12px 5%; font-size: 13px; color: #7090A0; }
+  .breadcrumb a { color: var(--blue); text-decoration: none; font-weight: 500; }
+  .breadcrumb a:hover { text-decoration: underline; }
+  .breadcrumb span { margin: 0 6px; }
+
+  @keyframes fadeUp { from { transform: translateY(22px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+  /* ── HERO ── */
+  .blog-hero {
+    background: var(--navy);
+    padding: 72px 5% 64px;
+    position: relative; overflow: hidden;
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 60px; align-items: center;
+  }
+  .hero-glow-1 { position: absolute; top: -100px; right: -80px; width: 480px; height: 480px; background: radial-gradient(circle, rgba(30,111,217,0.2) 0%, transparent 65%); pointer-events: none; animation: glowPulse 8s ease-in-out infinite; }
+  .hero-glow-2 { position: absolute; bottom: -60px; left: -60px; width: 340px; height: 340px; background: radial-gradient(circle, rgba(14,165,201,0.12) 0%, transparent 65%); pointer-events: none; animation: glowPulse 11s ease-in-out infinite reverse; }
+  @keyframes glowPulse { 0%,100% { opacity: 0.6; transform: scale(1); } 50% { opacity: 1; transform: scale(1.08); } }
+  .hero-grid-lines { position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(rgba(30,111,217,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(30,111,217,0.06) 1px, transparent 1px); background-size: 60px 60px; }
+
+  .hero-left { position: relative; z-index: 2; }
+  .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(30,111,217,0.14); border: 1px solid rgba(30,111,217,0.35); border-radius: 100px; padding: 7px 16px; font-size: 12px; font-weight: 600; color: var(--teal-lt); letter-spacing: 0.06em; margin-bottom: 22px; animation: fadeUp 0.6s ease-out both; }
+  .badge-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--teal); animation: dotBlink 2s ease-in-out infinite; }
+  @keyframes dotBlink { 0%,100% { opacity: 1; box-shadow: 0 0 0 0 rgba(14,165,201,0.5); } 50% { opacity: 0.8; box-shadow: 0 0 0 5px rgba(14,165,201,0); } }
+  .blog-hero h1 { font-family: 'Fraunces', serif; font-size: clamp(32px,4vw,52px); font-weight: 800; color: var(--white); line-height: 1.1; margin-bottom: 16px; animation: fadeUp 0.6s ease-out 0.15s both; }
+  .blog-hero h1 em { font-style: italic; background: linear-gradient(90deg, var(--gold), var(--gold-lt)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+  .blog-hero p { color: var(--slate); font-size: 16px; line-height: 1.75; margin-bottom: 30px; max-width: 460px; animation: fadeUp 0.6s ease-out 0.3s both; }
+
+  /* Search bar */
+  .blog-search { display: flex; gap: 0; animation: fadeUp 0.6s ease-out 0.45s both; }
+  .search-input { flex: 1; border: none; border-radius: 10px 0 0 10px; padding: 14px 18px; font-size: 14px; font-family: 'Plus Jakarta Sans', sans-serif; color: var(--navy); outline: none; background: rgba(255,255,255,0.95); }
+  .search-btn { background: linear-gradient(135deg, var(--blue), var(--teal)); color: #fff; border: none; border-radius: 0 10px 10px 0; padding: 14px 22px; font-size: 15px; cursor: pointer; transition: all 0.25s; }
+  .search-btn:hover { background: linear-gradient(135deg, var(--blue-lt), var(--teal-lt)); }
+
+  /* Hero featured post preview */
+  .hero-right { position: relative; z-index: 2; animation: fadeUp 0.6s ease-out 0.2s both; }
+  .hero-featured-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 18px; overflow: hidden;
+    transition: all 0.3s;
+    text-decoration: none; display: block;
+  }
+  .hero-featured-card:hover { background: rgba(255,255,255,0.1); transform: translateY(-6px); box-shadow: 0 20px 50px rgba(0,0,0,0.35); border-color: rgba(30,111,217,0.4); }
+  .hf-thumb { height: 180px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+  .hf-thumb::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.07) 1px, transparent 1px); background-size: 20px 20px; }
+  .hf-thumb-emoji { font-size: 52px; position: relative; z-index: 1; filter: drop-shadow(0 6px 16px rgba(0,0,0,0.4)); }
+  .hf-body { padding: 22px; }
+  .hf-cat { font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--teal-lt); margin-bottom: 8px; display: flex; align-items: center; gap: 6px; }
+  .hf-cat::before { content: ''; width: 12px; height: 2px; background: var(--teal-lt); display: inline-block; border-radius: 2px; }
+  .hf-title { font-family: 'Fraunces', serif; font-size: 18px; font-weight: 700; color: var(--white); line-height: 1.3; margin-bottom: 10px; }
+  .hf-meta { display: flex; align-items: center; gap: 14px; font-size: 12px; color: rgba(255,255,255,0.4); }
+  .hf-tag { display: inline-block; background: rgba(30,111,217,0.25); color: var(--teal-lt); font-size: 10px; font-weight: 700; padding: 3px 9px; border-radius: 100px; }
+
+  /* ── CATEGORY TABS ── */
+  .cat-bar { position: sticky; top: 66px; z-index: 400; background: rgba(255,255,255,0.97); backdrop-filter: blur(14px); border-bottom: 1px solid var(--border-lt); padding: 0 5%; }
+  .cat-inner { display: flex; gap: 0; overflow-x: auto; scrollbar-width: none; }
+  .cat-inner::-webkit-scrollbar { display: none; }
+  .cat-btn { display: flex; align-items: center; gap: 8px; padding: 18px 18px; font-size: 13.5px; font-weight: 600; color: #7090A0; border: none; background: none; cursor: pointer; white-space: nowrap; border-bottom: 3px solid transparent; transition: all 0.25s; font-family: 'Plus Jakarta Sans', sans-serif; }
+  .cat-btn:hover { color: var(--navy); }
+  .cat-btn.active { color: var(--blue); border-bottom-color: var(--blue); }
+  .cat-btn .c-ico { font-size: 15px; }
+
+  /* ── MAIN LAYOUT ── */
+  .blog-main { padding: 52px 5% 88px; display: grid; grid-template-columns: 1fr 320px; gap: 48px; align-items: start; }
+
+  /* ── POSTS GRID ── */
+  .posts-area {}
+  .posts-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 32px; }
+  .posts-header h2 { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 700; color: var(--navy); }
+  .posts-count { font-size: 13px; color: #7090A0; font-weight: 500; }
+
+  /* Featured post (full width) */
+  .post-featured {
+    display: grid; grid-template-columns: 1.2fr 0.8fr;
+    gap: 0; border: 1px solid var(--border-lt);
+    border-radius: var(--radius); overflow: hidden;
+    margin-bottom: 28px; background: var(--white);
+    transition: all 0.3s; text-decoration: none;
+    position: relative;
+  }
+  .post-featured:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(30,111,217,0.12); border-color: rgba(30,111,217,0.3); }
+  .pf-thumb { display: flex; align-items: center; justify-content: center; min-height: 240px; position: relative; overflow: hidden; }
+  .pf-thumb::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px); background-size: 20px 20px; }
+  .pf-thumb-emoji { font-size: 56px; position: relative; z-index: 1; filter: drop-shadow(0 8px 20px rgba(0,0,0,0.3)); }
+  .pf-body { padding: 36px 32px; display: flex; flex-direction: column; justify-content: center; border-left: 1px solid var(--border-lt); }
+  .featured-label { display: inline-flex; align-items: center; gap: 6px; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); background: rgba(232,162,52,0.1); border: 1px solid rgba(232,162,52,0.25); padding: 4px 12px; border-radius: 100px; margin-bottom: 14px; width: fit-content; }
+  .pf-cat { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--blue); margin-bottom: 10px; }
+  .pf-title { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 700; color: var(--navy); line-height: 1.3; margin-bottom: 12px; }
+  .pf-excerpt { color: var(--text-body); font-size: 14px; line-height: 1.75; margin-bottom: 20px; }
+  .pf-meta { display: flex; align-items: center; gap: 16px; }
+  .pf-author { display: flex; align-items: center; gap: 8px; }
+  .author-avatar { width: 30px; height: 30px; border-radius: 50%; background: linear-gradient(135deg, var(--blue), var(--teal)); display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: #fff; flex-shrink: 0; }
+  .author-name { font-size: 13px; font-weight: 600; color: var(--navy); }
+  .post-date { font-size: 12px; color: #7090A0; }
+  .read-time { font-size: 12px; color: #7090A0; }
+  .pf-read-link { display: inline-flex; align-items: center; gap: 6px; color: var(--blue); font-size: 13px; font-weight: 700; margin-top: 18px; transition: gap 0.25s; }
+  .post-featured:hover .pf-read-link { gap: 10px; }
+
+  /* Post card grid */
+  .posts-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 22px; }
+  .post-card { border: 1px solid var(--border-lt); border-radius: var(--radius); overflow: hidden; background: var(--white); transition: all 0.3s; text-decoration: none; display: block; position: relative; }
+  .post-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--blue), var(--teal)); transform: scaleX(0); transform-origin: left; transition: transform 0.35s; }
+  .post-card:hover::after { transform: scaleX(1); }
+  .post-card:hover { transform: translateY(-8px); box-shadow: 0 16px 40px rgba(30,111,217,0.1); border-color: rgba(30,111,217,0.25); }
+  .pc-thumb { height: 160px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+  .pc-thumb::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px); background-size: 18px 18px; }
+  .pc-emoji { font-size: 36px; position: relative; z-index: 1; filter: drop-shadow(0 4px 12px rgba(0,0,0,0.25)); }
+  .pc-body { padding: 20px; }
+  .pc-cat { font-size: 10.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--blue); margin-bottom: 8px; }
+  .pc-title { font-family: 'Fraunces', serif; font-size: 16px; font-weight: 700; color: var(--navy); line-height: 1.35; margin-bottom: 8px; }
+  .pc-excerpt { color: var(--text-body); font-size: 13px; line-height: 1.7; margin-bottom: 14px; }
+  .pc-footer { display: flex; justify-content: space-between; align-items: center; }
+  .pc-meta { font-size: 11.5px; color: #7090A0; }
+  .pc-arrow { color: var(--blue); font-size: 14px; font-weight: 700; transition: transform 0.2s; }
+  .post-card:hover .pc-arrow { transform: translateX(4px); }
+
+  /* Pagination */
+  .pagination { display: flex; gap: 8px; align-items: center; margin-top: 44px; }
+  .page-btn { width: 38px; height: 38px; border-radius: 8px; border: 1.5px solid var(--border-lt); background: var(--white); font-size: 13px; font-weight: 600; color: var(--navy); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.25s; font-family: 'Plus Jakarta Sans', sans-serif; }
+  .page-btn:hover { border-color: var(--blue); color: var(--blue); }
+  .page-btn.active { background: var(--blue); color: #fff; border-color: var(--blue); }
+  .page-btn.arr { font-size: 16px; }
+
+  /* ── SIDEBAR ── */
+  .sidebar { display: flex; flex-direction: column; gap: 28px; position: sticky; top: 130px; }
+
+  .sidebar-widget { background: var(--off); border: 1px solid var(--border-lt); border-radius: var(--radius); padding: 26px; }
+  .sw-title { font-family: 'Fraunces', serif; font-size: 17px; font-weight: 700; color: var(--navy); margin-bottom: 18px; display: flex; align-items: center; gap: 8px; }
+  .sw-title-line { width: 18px; height: 3px; background: linear-gradient(90deg, var(--blue), var(--teal)); border-radius: 2px; flex-shrink: 0; }
+
+  /* Newsletter widget */
+  .newsletter-widget { background: var(--navy-2); border: 1px solid rgba(30,111,217,0.3); }
+  .newsletter-widget .sw-title { color: var(--white); }
+  .newsletter-widget p { color: var(--slate); font-size: 13.5px; line-height: 1.65; margin-bottom: 16px; }
+  .nl-input { width: 100%; border: 1.5px solid rgba(255,255,255,0.12); border-radius: 8px; padding: 11px 14px; font-size: 13.5px; font-family: 'Plus Jakarta Sans', sans-serif; color: var(--white); background: rgba(255,255,255,0.07); outline: none; margin-bottom: 10px; transition: border 0.2s; }
+  .nl-input::placeholder { color: rgba(255,255,255,0.3); }
+  .nl-input:focus { border-color: rgba(30,111,217,0.5); }
+  .nl-btn { width: 100%; background: linear-gradient(135deg, var(--blue), var(--teal)); color: #fff; border: none; border-radius: 8px; padding: 12px; font-size: 13.5px; font-weight: 700; cursor: pointer; font-family: 'Plus Jakarta Sans', sans-serif; transition: all 0.25s; }
+  .nl-btn:hover { box-shadow: 0 6px 20px rgba(30,111,217,0.4); }
+
+  /* Popular posts */
+  .popular-list { display: flex; flex-direction: column; gap: 14px; }
+  .pop-item { display: flex; gap: 12px; text-decoration: none; align-items: flex-start; transition: transform 0.2s; }
+  .pop-item:hover { transform: translateX(4px); }
+  .pop-num { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 800; color: rgba(30,111,217,0.2); min-width: 28px; line-height: 1; }
+  .pop-info {}
+  .pop-title { font-size: 13.5px; font-weight: 600; color: var(--navy); line-height: 1.4; margin-bottom: 3px; }
+  .pop-item:hover .pop-title { color: var(--blue); }
+  .pop-meta { font-size: 11.5px; color: #7090A0; }
+
+  /* Tags widget */
+  .tags-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
+  .blog-tag { background: var(--white); border: 1.5px solid var(--border-lt); border-radius: 100px; padding: 6px 14px; font-size: 12px; font-weight: 600; color: #5A7080; text-decoration: none; transition: all 0.25s; cursor: pointer; }
+  .blog-tag:hover { background: rgba(30,111,217,0.08); border-color: rgba(30,111,217,0.3); color: var(--blue); }
+  .blog-tag.active { background: rgba(30,111,217,0.1); border-color: rgba(30,111,217,0.35); color: var(--blue); }
+
+  /* Categories widget */
+  .cat-list { list-style: none; display: flex; flex-direction: column; gap: 0; }
+  .cat-list li { border-bottom: 1px solid var(--border-lt); }
+  .cat-list li:last-child { border-bottom: none; }
+  .cat-list a { display: flex; justify-content: space-between; align-items: center; padding: 11px 0; font-size: 14px; color: var(--navy); text-decoration: none; font-weight: 500; transition: all 0.2s; }
+  .cat-list a:hover { color: var(--blue); padding-left: 4px; }
+  .cat-n { font-size: 11.5px; font-weight: 700; background: var(--off); color: #7090A0; padding: 2px 8px; border-radius: 100px; }
+
+  /* Demo CTA widget */
+  .demo-widget { background: linear-gradient(150deg, var(--navy-2), var(--navy-3)); border: 1px solid rgba(30,111,217,0.35); text-align: center; padding: 28px 22px; }
+  .demo-widget .dw-ico { font-size: 36px; margin-bottom: 12px; }
+  .demo-widget h4 { font-family: 'Fraunces', serif; font-size: 18px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+  .demo-widget p { color: var(--slate); font-size: 13px; line-height: 1.65; margin-bottom: 18px; }
+  .demo-widget a { display: block; background: linear-gradient(135deg, var(--blue), var(--teal)); color: #fff; border-radius: 9px; padding: 12px; font-size: 13.5px; font-weight: 700; text-decoration: none; transition: all 0.25s; box-shadow: 0 4px 16px rgba(30,111,217,0.3); }
+  .demo-widget a:hover { box-shadow: 0 8px 24px rgba(30,111,217,0.45); transform: translateY(-2px); }
+
+  /* ── FOOTER ── */
+  footer { background: var(--navy); border-top: 1px solid var(--border); padding: 64px 5% 32px; color: var(--slate); }
+  .footer-grid { display: grid; grid-template-columns: 2.2fr 1fr 1fr 1fr; gap: 44px; margin-bottom: 44px; }
+  .footer-brand-name { font-family: 'Fraunces', serif; font-weight: 700; font-size: 22px; color: var(--white); margin-bottom: 12px; }
+  .footer-brand-name span { color: var(--gold); }
+  .footer-desc { font-size: 14px; line-height: 1.7; margin-bottom: 20px; }
+  .footer-socials { display: flex; gap: 10px; }
+  .social-btn { width: 36px; height: 36px; border-radius: 8px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; text-decoration: none; color: var(--slate); font-size: 13px; font-weight: 700; transition: all 0.25s; }
+  .social-btn:hover { background: rgba(30,111,217,0.25); border-color: rgba(30,111,217,0.5); color: var(--white); transform: translateY(-3px); }
+  .footer-col h5 { font-size: 13px; font-weight: 700; color: var(--white); margin-bottom: 16px; letter-spacing: 0.04em; text-transform: uppercase; }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .footer-col ul a { color: var(--slate); text-decoration: none; font-size: 14px; transition: all 0.25s; display: inline-block; }
+  .footer-col ul a:hover { color: var(--white); transform: translateX(3px); }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; font-size: 13px; }
+
+  /* Fade in */
+  .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .fade-in.visible { opacity: 1; transform: none; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1100px) { .blog-main { grid-template-columns: 1fr 280px; gap: 36px; } }
+  @media (max-width: 960px) {
+    .blog-hero { grid-template-columns: 1fr; }
+    .hero-right { display: none; }
+    .blog-main { grid-template-columns: 1fr; }
+    .sidebar { position: static; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .post-featured { grid-template-columns: 1fr; }
+    .pf-thumb { min-height: 180px; }
+    .pf-body { border-left: none; border-top: 1px solid var(--border-lt); }
+  }
+  @media (max-width: 620px) {
+    nav { padding: 0 4%; } .nav-links { display: none; }
+    .posts-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+    .blog-hero { padding: 52px 4% 48px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="index.html">
+    <div class="nav-logo-mark"><img src="images/edugenius-logo.webp" alt="Edugenius"></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html#products">Products</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="index.html#why">Why Us</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="index.html#contact">Get a Demo</a>
+</nav>
+
+<!-- BREADCRUMB -->
+<nav class="breadcrumb">
+  <a href="index.html">Home</a><span>›</span>Blog
+</nav>
+
+<!-- HERO -->
+<div class="blog-hero">
+  <div class="hero-glow-1"></div>
+  <div class="hero-glow-2"></div>
+  <div class="hero-grid-lines"></div>
+
+  <div class="hero-left">
+    <div class="hero-badge"><span class="badge-dot"></span>EdTech Insights &nbsp;·&nbsp; For Indian Schools</div>
+    <h1>Ideas That<br><em>Transform</em><br>Schools</h1>
+    <p>Guides, insights and stories on smart classrooms, AI in education, STEM labs and school innovation — from the team trusted by 900+ schools across India.</p>
+    <div class="blog-search">
+      <input class="search-input" type="text" placeholder="Search articles — smart classroom, robotics, NEP…" id="searchInput">
+      <button class="search-btn" onclick="handleSearch()">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <a class="hero-featured-card" href="#">
+      <div class="hf-thumb" style="background:linear-gradient(145deg,#0B1628,#1A3456);">
+        <span class="hf-thumb-emoji">🤖</span>
+      </div>
+      <div class="hf-body">
+        <div class="hf-cat">Featured Article</div>
+        <div class="hf-title">How AI is Changing the Way Indian Schools Teach — And What Principals Need to Know</div>
+        <div class="hf-meta">
+          <span class="hf-tag">AI in Education</span>
+          <span>8 min read</span>
+          <span>May 2025</span>
+        </div>
+      </div>
+    </a>
+  </div>
+</div>
+
+<!-- CATEGORY TABS -->
+<div class="cat-bar">
+  <div class="cat-inner">
+    <button class="cat-btn active" data-cat="all"><span class="c-ico">📰</span> All Articles</button>
+    <button class="cat-btn" data-cat="smart"><span class="c-ico">🖥️</span> Smart Classrooms</button>
+    <button class="cat-btn" data-cat="ai"><span class="c-ico">🤖</span> AI &amp; Coding</button>
+    <button class="cat-btn" data-cat="stem"><span class="c-ico">🔬</span> STEM &amp; Labs</button>
+    <button class="cat-btn" data-cat="nep"><span class="c-ico">📋</span> NEP 2020</button>
+    <button class="cat-btn" data-cat="school"><span class="c-ico">🏫</span> School Leadership</button>
+    <button class="cat-btn" data-cat="space"><span class="c-ico">🚀</span> Space &amp; Astronomy</button>
+    <button class="cat-btn" data-cat="innov"><span class="c-ico">💡</span> Innovation</button>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="blog-main">
+
+  <!-- POSTS -->
+  <div class="posts-area">
+    <div class="posts-header">
+      <h2>Latest Articles</h2>
+      <span class="posts-count" id="postsCount">Showing 9 articles</span>
+    </div>
+
+    <!-- Featured post -->
+    <a class="post-featured fade-in" href="#" data-cat="ai">
+      <div class="pf-thumb" style="background:linear-gradient(145deg,#0B1628,#1E3A5F);">
+        <span class="pf-thumb-emoji">🤖</span>
+      </div>
+      <div class="pf-body">
+        <span class="featured-label">⭐ Featured</span>
+        <div class="pf-cat">AI in Education</div>
+        <div class="pf-title">How AI is Changing the Way Indian Schools Teach — And What Every Principal Needs to Know in 2025</div>
+        <div class="pf-excerpt">From AI-powered lesson planning to intelligent student tracking, the classroom of 2025 looks fundamentally different. Here's a practical, jargon-free guide for school leaders navigating this shift.</div>
+        <div class="pf-meta">
+          <div class="pf-author">
+            <div class="author-avatar">EG</div>
+            <span class="author-name">Edugenius Team</span>
+          </div>
+          <span class="post-date">20 May 2025</span>
+          <span class="read-time">8 min read</span>
+        </div>
+        <div class="pf-read-link">Read Article <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+      </div>
+    </a>
+
+    <!-- Post grid -->
+    <div class="posts-grid" id="postsGrid">
+
+      <a class="post-card fade-in" href="#" data-cat="smart">
+        <div class="pc-thumb" style="background:linear-gradient(145deg,#0B1628,#1A3456);">
+          <span class="pc-emoji">🖥️</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">Smart Classrooms</div>
+          <div class="pc-title">65" vs 75" vs 86" — Which Smart Panel Size Is Right for Your Classroom?</div>
+          <div class="pc-excerpt">A practical guide to choosing the right panel size based on classroom dimensions, student count and teaching style.</div>
+          <div class="pc-footer">
+            <span class="pc-meta">15 May 2025 · 5 min</span>
+            <span class="pc-arrow">→</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="post-card fade-in" href="#" data-cat="nep">
+        <div class="pc-thumb" style="background:linear-gradient(145deg,#1E3A5F,#1E6FD9);">
+          <span class="pc-emoji">📋</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">NEP 2020</div>
+          <div class="pc-title">NEP 2020 and EdTech: What Schools Must Have in Place by 2026</div>
+          <div class="pc-excerpt">A school-by-school breakdown of what the National Education Policy requires, what's optional, and where most schools are still falling short.</div>
+          <div class="pc-footer">
+            <span class="pc-meta">10 May 2025 · 7 min</span>
+            <span class="pc-arrow">→</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="post-card fade-in" href="#" data-cat="stem">
+        <div class="pc-thumb" style="background:linear-gradient(145deg,#064E3B,#059669);">
+          <span class="pc-emoji">🔬</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">STEM &amp; Labs</div>
+          <div class="pc-title">Why 3D Science Labs Outperform Traditional Wet Labs — and Cost Less to Run</div>
+          <div class="pc-excerpt">Virtual 3D practicals cover the same curriculum as physical labs — at zero consumable cost, with zero safety risk, and with measurably better student recall.</div>
+          <div class="pc-footer">
+            <span class="pc-meta">5 May 2025 · 6 min</span>
+            <span class="pc-arrow">→</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="post-card fade-in" href="#" data-cat="innov">
+        <div class="pc-thumb" style="background:linear-gradient(145deg,#431407,#EA580C);">
+          <span class="pc-emoji">🚁</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">Innovation</div>
+          <div class="pc-title">Our Grade 7 Students Built and Flew Drones — Here's What Happened Next</div>
+          <div class="pc-excerpt">A case study from Presidency School, Ahmedabad — how the Drone & Aerodynamics module changed student engagement in science and maths.</div>
+          <div class="pc-footer">
+            <span class="pc-meta">28 Apr 2025 · 5 min</span>
+            <span class="pc-arrow">→</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="post-card fade-in" href="#" data-cat="school">
+        <div class="pc-thumb" style="background:linear-gradient(145deg,#112240,#1A3456);">
+          <span class="pc-emoji">🏫</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">School Leadership</div>
+          <div class="pc-title">Contractual vs One-Time Purchase: Which EdTech Model Makes More Financial Sense for Your School?</div>
+          <div class="pc-excerpt">A finance director's perspective on the true total cost of ownership for school EdTech — when paying yearly beats buying upfront.</div>
+          <div class="pc-footer">
+            <span class="pc-meta">22 Apr 2025 · 8 min</span>
+            <span class="pc-arrow">→</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="post-card fade-in" href="#" data-cat="space">
+        <div class="pc-thumb" style="background:linear-gradient(145deg,#0C0A2E,#1E1B4B);">
+          <span class="pc-emoji">🚀</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">Space &amp; Astronomy</div>
+          <div class="pc-title">After Chandrayaan-3: Why Every Indian School Needs a Space Science Program Right Now</div>
+          <div class="pc-excerpt">India's historic moon landing created a generation of space-curious children. Here's how schools can channel that curiosity into structured, lasting learning.</div>
+          <div class="pc-footer">
+            <span class="pc-meta">16 Apr 2025 · 6 min</span>
+            <span class="pc-arrow">→</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="post-card fade-in" href="#" data-cat="smart">
+        <div class="pc-thumb" style="background:linear-gradient(145deg,#0B1628,#1E6FD9);">
+          <span class="pc-emoji">👩‍🏫</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">Smart Classrooms</div>
+          <div class="pc-title">How to Get Teachers to Actually Use the Smart Panel — Without the Resistance</div>
+          <div class="pc-excerpt">The most common reason smart classrooms underperform is teacher adoption, not hardware. Here's a proven framework for change management in schools.</div>
+          <div class="pc-footer">
+            <span class="pc-meta">10 Apr 2025 · 7 min</span>
+            <span class="pc-arrow">→</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="post-card fade-in" href="#" data-cat="ai">
+        <div class="pc-thumb" style="background:linear-gradient(145deg,#1C1B40,#312E81);">
+          <span class="pc-emoji">💻</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">AI &amp; Coding</div>
+          <div class="pc-title">From Block Coding to Python: The Right Coding Curriculum for Each Grade Level</div>
+          <div class="pc-excerpt">A grade-by-grade breakdown of which coding language and tools are developmentally appropriate — and what to avoid introducing too early.</div>
+          <div class="pc-footer">
+            <span class="pc-meta">3 Apr 2025 · 6 min</span>
+            <span class="pc-arrow">→</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="post-card fade-in" href="#" data-cat="stem">
+        <div class="pc-thumb" style="background:linear-gradient(145deg,#1E3A5F,#0EA5C9);">
+          <span class="pc-emoji">🥽</span>
+        </div>
+        <div class="pc-body">
+          <div class="pc-cat">STEM &amp; Labs</div>
+          <div class="pc-title">VR in Schools: Five Subject Areas Where Virtual Reality Delivers Results You Can Measure</div>
+          <div class="pc-excerpt">History tours, chemistry experiments, biology dissections, physics simulations — five concrete use cases for school VR with real outcome data from Indian schools.</div>
+          <div class="pc-footer">
+            <span class="pc-meta">28 Mar 2025 · 5 min</span>
+            <span class="pc-arrow">→</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination">
+      <button class="page-btn arr">←</button>
+      <button class="page-btn active">1</button>
+      <button class="page-btn">2</button>
+      <button class="page-btn">3</button>
+      <button class="page-btn">4</button>
+      <button class="page-btn arr">→</button>
+    </div>
+  </div>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <!-- Newsletter -->
+    <div class="sidebar-widget newsletter-widget">
+      <div class="sw-title"><span class="sw-title-line"></span>Get New Articles</div>
+      <p>One email per week. EdTech insights, school case studies and product guides — no spam, ever.</p>
+      <input class="nl-input" type="email" placeholder="Your email address">
+      <button class="nl-btn">Subscribe Free →</button>
+    </div>
+
+    <!-- Popular posts -->
+    <div class="sidebar-widget">
+      <div class="sw-title"><span class="sw-title-line"></span>Most Read</div>
+      <div class="popular-list">
+        <a class="pop-item" href="#">
+          <span class="pop-num">01</span>
+          <div class="pop-info"><div class="pop-title">How AI Is Changing the Way Indian Schools Teach</div><div class="pop-meta">8 min · AI in Education</div></div>
+        </a>
+        <a class="pop-item" href="#">
+          <span class="pop-num">02</span>
+          <div class="pop-info"><div class="pop-title">NEP 2020 and EdTech: What Schools Must Have by 2026</div><div class="pop-meta">7 min · NEP 2020</div></div>
+        </a>
+        <a class="pop-item" href="#">
+          <span class="pop-num">03</span>
+          <div class="pop-info"><div class="pop-title">Contractual vs One-Time Purchase — Which Model Makes Sense?</div><div class="pop-meta">8 min · School Leadership</div></div>
+        </a>
+        <a class="pop-item" href="#">
+          <span class="pop-num">04</span>
+          <div class="pop-info"><div class="pop-title">After Chandrayaan-3: Why Every School Needs a Space Program</div><div class="pop-meta">6 min · Space &amp; Astronomy</div></div>
+        </a>
+        <a class="pop-item" href="#">
+          <span class="pop-num">05</span>
+          <div class="pop-info"><div class="pop-title">Why 3D Science Labs Outperform Wet Labs</div><div class="pop-meta">6 min · STEM &amp; Labs</div></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <div class="sidebar-widget">
+      <div class="sw-title"><span class="sw-title-line"></span>Browse by Topic</div>
+      <ul class="cat-list">
+        <li><a href="#">Smart Classrooms <span class="cat-n">12</span></a></li>
+        <li><a href="#">AI &amp; Coding <span class="cat-n">9</span></a></li>
+        <li><a href="#">STEM &amp; Labs <span class="cat-n">11</span></a></li>
+        <li><a href="#">NEP 2020 <span class="cat-n">7</span></a></li>
+        <li><a href="#">School Leadership <span class="cat-n">8</span></a></li>
+        <li><a href="#">Space &amp; Astronomy <span class="cat-n">5</span></a></li>
+        <li><a href="#">Innovation Lab <span class="cat-n">6</span></a></li>
+      </ul>
+    </div>
+
+    <!-- Tags -->
+    <div class="sidebar-widget">
+      <div class="sw-title"><span class="sw-title-line"></span>Tags</div>
+      <div class="tags-cloud">
+        <span class="blog-tag active">Smart Panel</span>
+        <span class="blog-tag">CBSE</span>
+        <span class="blog-tag">NEP 2020</span>
+        <span class="blog-tag">Robotics</span>
+        <span class="blog-tag">AI</span>
+        <span class="blog-tag">Coding</span>
+        <span class="blog-tag">3D Lab</span>
+        <span class="blog-tag">VR</span>
+        <span class="blog-tag">Space</span>
+        <span class="blog-tag">ISRO</span>
+        <span class="blog-tag">Drones</span>
+        <span class="blog-tag">E-Library</span>
+        <span class="blog-tag">Innovation</span>
+        <span class="blog-tag">EdTech</span>
+        <span class="blog-tag">STEM</span>
+        <span class="blog-tag">Principal</span>
+      </div>
+    </div>
+
+    <!-- Demo CTA -->
+    <div class="sidebar-widget demo-widget">
+      <div class="dw-ico">🏫</div>
+      <h4>See It Live at Your School</h4>
+      <p>Book a free demo — our team will visit your school and demonstrate any product, no commitment required.</p>
+      <a href="index.html#contact">Request Free Demo →</a>
+    </div>
+
+  </aside>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">Edu<span>genius</span></div>
+      <p class="footer-desc">Transforming schools with future-ready technology. Trusted by 900+ schools across India — from Smart Classrooms to Space Labs.</p>
+      <div class="footer-socials">
+        <a class="social-btn" href="https://www.facebook.com/EdugeniusSoftwaresLLP/" target="_blank">f</a>
+        <a class="social-btn" href="https://www.instagram.com/edugenius_softwares/" target="_blank">ig</a>
+        <a class="social-btn" href="https://www.linkedin.com/company/edugenius-softwares-llp" target="_blank">in</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Products</h5>
+      <ul>
+        <li><a href="smart-classroom.html">Smart Classroom</a></li>
+        <li><a href="3d-science-lab.html">3D Science Lab</a></li>
+        <li><a href="#">E-Library &amp; Language Lab</a></li>
+        <li><a href="#">VR Lab</a></li>
+        <li><a href="space-astronomy-lab.html">Space &amp; Astronomy</a></li>
+        <li><a href="innovation-lab.html">AI Skill Lab</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+     <li><a href="blog.html">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:+919326866901">+91-9326866901</a></li>
+        <li><a href="mailto:Business@edugenius.in">Business@edugenius.in</a></li>
+        <li><a href="#">Mumbai, India</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Edugenius Softwares LLP. All rights reserved.</span>
+    <span>Made with care for Indian Education</span>
+  </div>
+</footer>
+
+<script>
+  /* Fade in */
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  /* Category filter */
+  const catBtns = document.querySelectorAll('.cat-btn');
+  const posts   = Array.from(document.querySelectorAll('[data-cat]'));
+  const featured = document.querySelector('.post-featured');
+
+  catBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      catBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.dataset.cat;
+
+      // Featured post
+      if (cat === 'all' || cat === 'ai') {
+        featured.style.display = '';
+      } else {
+        featured.style.display = 'none';
+      }
+
+      // Grid cards
+      let count = (cat === 'all' || cat === 'ai') ? 1 : 0;
+      posts.filter(p => p !== featured).forEach(p => {
+        const show = cat === 'all' || p.dataset.cat === cat;
+        p.style.display = show ? '' : 'none';
+        if (show) count++;
+      });
+
+      document.getElementById('postsCount').textContent = `Showing ${count} article${count !== 1 ? 's' : ''}`;
+    });
+  });
+
+  /* Tags */
+  document.querySelectorAll('.blog-tag').forEach(tag => {
+    tag.addEventListener('click', () => {
+      document.querySelectorAll('.blog-tag').forEach(t => t.classList.remove('active'));
+      tag.classList.add('active');
+    });
+  });
+
+  /* Search */
+  function handleSearch() {
+    const q = document.getElementById('searchInput').value.toLowerCase().trim();
+    if (!q) return;
+    let count = 0;
+    posts.forEach(p => {
+      const text = p.textContent.toLowerCase();
+      const show = text.includes(q);
+      p.style.display = show ? '' : 'none';
+      if (show) count++;
+    });
+    document.getElementById('postsCount').textContent = `${count} result${count !== 1 ? 's' : ''} for "${q}"`;
+    catBtns.forEach(b => b.classList.remove('active'));
+  }
+  document.getElementById('searchInput').addEventListener('keydown', e => { if (e.key === 'Enter') handleSearch(); });
+
+  /* Pagination (UI only) */
+  document.querySelectorAll('.page-btn:not(.arr)').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.page-btn:not(.arr)').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>

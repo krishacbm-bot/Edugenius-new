@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX'); // Replace with your Measurement ID
+</script>
+<title>E-Library & Language Lab for Schools | Animated E-Books, AI Story Writing & LSRW | Edugenius</title>
+<meta name="description" content="Edugenius E-Library & Language Lab: Animated e-books, e-newspapers, audio books, AI Story Writing, and LSRW Language Lab for KG to Class 10+. Home reading access with school logo. Trusted by 900+ Indian schools.">
+<meta name="keywords" content="e-library for school India, digital library school, animated ebooks school, language lab school India, LSRW language lab, e-library CBSE school, AI story writing school, audio books for students, school digital library software">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Edugenius Softwares LLP">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Edugenius E-Library & Language Lab",
+  "description": "Digital library and language lab for schools covering KG to Class 10+. Includes animated e-books with voice and animation, e-newspapers, magazines, audio books, AI Story Writing software, and an LSRW-focused Language Lab.",
+  "brand": { "@type": "Brand", "name": "Edugenius" },
+  "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "priceCurrency": "INR" },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "900" }
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Fraunces:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    /* Brand core */
+    --navy:      #0B1628;
+    --navy-2:    #112240;
+    --navy-3:    #1A3456;
+    --blue:      #1E6FD9;
+    --blue-lt:   #3B8AF0;
+    --gold:      #E8A234;
+    --gold-lt:   #F5BE6A;
+    --teal:      #0EA5C9;
+    --teal-lt:   #38BDF8;
+    --white:     #FFFFFF;
+    --off:       #F4F7FC;
+    --slate:     #8AA0BF;
+    --border:    #1E3A5F;
+    --border-lt: #DDE5EF;
+    --radius:    14px;
+    
+    /* Library accent — warm emerald */
+    --lib:       #059669;
+    --lib-lt:    #10B981;
+    --lib-pale:  #ECFDF5;
+    --lib-mid:   #047857;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--white);
+    color: var(--navy);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* noise overlay */
+  body::after {
+    content: '';
+    position: fixed; inset: 0; z-index: 9999;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none; opacity: 0.6;
+  }
+
+  /* ── NAV ── */
+/* ── NAV ── */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 500;
+  height: 100px;
+  width: 100%;
+  background: rgba(245, 247, 250, 0.97);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(30, 111, 217, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5%;
+  animation: navSlide 0.5s ease-out;
+}
+
+/* LOGO */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.nav-logo-mark img {
+  width: 100px;
+  height: 70px;
+  object-fit: contain;
+  display: block;
+}
+
+/* NAV ANIMATION */
+@keyframes navSlide {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
+}
+
+.nav-links li {
+  list-style: none;
+}
+
+.nav-links a {
+  color: rgba(0, 0, 0, 0.7);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 9px 14px;
+  border-radius: 7px;
+  transition: all 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: #0d182a;
+  background: rgba(30, 111, 217, 0.08);
+}
+
+/* CTA BUTTON */
+.nav-cta {
+  background: linear-gradient(135deg, var(--blue), var(--teal));
+  color: var(--white);
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 16px rgba(30, 111, 217, 0.35);
+}
+
+.nav-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(30, 111, 217, 0.5);
+}
+
+/* ── BREADCRUMB ── */
+.breadcrumb {
+  position: sticky;
+  top: 100px;           /* sits flush under the nav */
+  z-index: 499;         /* one below nav */
+  background: var(--off);
+  border-bottom: 1px solid var(--border-lt);
+  padding: 12px 5%;
+  height: 50px;
+  font-size: 13px;
+  color: #7090a0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.breadcrumb a {
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb span {
+  margin: 0 6px;
+}
+
+/* ── MOBILE ── */
+@media (max-width: 900px) {
+  nav {
+    height: auto;
+    padding: 14px 5%;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .nav-logo-mark img {
+    width: 80px;
+    height: 60px;
+  }
+
+  .nav-cta {
+    width: 100%;
+    text-align: center;
+  }
+
+  .breadcrumb {
+    top: auto;           /* nav height is dynamic on mobile */
+    position: relative;  /* don't sticky-stick on mobile */
+  }
+}
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--navy);
+    padding: 88px 5% 0;
+    display: grid; grid-template-columns: 1.1fr 0.9fr;
+    gap: 64px; align-items: end;
+    min-height: 560px;
+    position: relative; overflow: hidden;
+  }
+  .hero-glow-1 {
+    position: absolute; top: -100px; right: -80px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(5,150,105,0.15) 0%, transparent 65%);
+    pointer-events: none; animation: glowPulse 9s ease-in-out infinite;
+  }
+  .hero-glow-2 {
+    position: absolute; bottom: -80px; left: -60px;
+    width: 360px; height: 360px;
+    background: radial-gradient(circle, rgba(14,165,201,0.1) 0%, transparent 65%);
+    pointer-events: none; animation: glowPulse 12s ease-in-out infinite reverse;
+  }
+  @keyframes glowPulse {
+    0%,100% { opacity: 0.6; transform: scale(1); }
+    50%      { opacity: 1;   transform: scale(1.08); }
+  }
+
+  .hero-content { position: relative; z-index: 2; padding-bottom: 80px; }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(5,150,105,0.15);
+    border: 1px solid rgba(5,150,105,0.4);
+    border-radius: 100px; padding: 7px 16px;
+    font-size: 12px; font-weight: 600; color: #6EE7B7;
+    letter-spacing: 0.06em; margin-bottom: 24px;
+    animation: fadeUp 0.7s ease-out both;
+  }
+  .badge-dot {
+    width: 7px; height: 7px; border-radius: 50%; background: var(--lib-lt);
+    animation: dotBlink 2s ease-in-out infinite;
+  }
+  @keyframes dotBlink {
+    0%,100% { opacity: 1; box-shadow: 0 0 0 0 rgba(16,185,129,0.5); }
+    50%      { opacity: 0.8; box-shadow: 0 0 0 5px rgba(16,185,129,0); }
+  }
+
+  .hero h1 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(32px,4vw,54px); font-weight: 800;
+    color: var(--white); line-height: 1.08; margin-bottom: 20px;
+    animation: fadeUp 0.7s ease-out 0.15s both;
+  }
+  .hero h1 em {
+    font-style: italic;
+    background: linear-gradient(90deg, var(--gold), var(--gold-lt));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  }
+  .hero p {
+    color: var(--slate); font-size: 16px; line-height: 1.75;
+    margin-bottom: 28px; max-width: 480px;
+    animation: fadeUp 0.7s ease-out 0.3s both;
+  }
+  .hero-chips {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px;
+    animation: fadeUp 0.7s ease-out 0.38s both;
+  }
+  .chip {
+    background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 100px; padding: 6px 14px;
+    font-size: 12px; font-weight: 500; color: rgba(255,255,255,0.85);
+  }
+  .hero-btns {
+    display: flex; gap: 14px; flex-wrap: wrap;
+    animation: fadeUp 0.7s ease-out 0.45s both;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--lib), var(--lib-lt));
+    color: var(--white); padding: 14px 28px; border-radius: 10px;
+    font-size: 15px; font-weight: 600; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 8px;
+    border: none; cursor: pointer;
+    box-shadow: 0 6px 20px rgba(5,150,105,0.4);
+    transition: all 0.3s;
+  }
+  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(5,150,105,0.55); }
+  .btn-outline {
+    border: 1.5px solid rgba(255,255,255,0.2); color: rgba(255,255,255,0.85);
+    padding: 13px 26px; border-radius: 10px;
+    font-size: 15px; font-weight: 600; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(255,255,255,0.05); cursor: pointer; transition: all 0.3s;
+  }
+  .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.35); }
+
+  @keyframes fadeUp {
+    from { transform: translateY(24px); opacity: 0; }
+    to   { transform: translateY(0);    opacity: 1; }
+  }
+
+  /* Hero Visual — Library Screen */
+  .hero-visual {
+    position: relative; z-index: 2;
+    display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+    animation: fadeUp 0.7s ease-out 0.2s both;
+  }
+  .library-frame {
+    width: 100%; max-width: 420px;
+    background: rgba(5,150,105,0.08);
+    border: 1.5px solid rgba(5,150,105,0.3);
+    border-radius: 18px 18px 0 0; border-bottom: none;
+    padding: 20px 18px 0;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.4), 0 0 50px rgba(5,150,105,0.1);
+    position: relative; overflow: hidden;
+  }
+  .library-frame::before {
+    content: ''; position: absolute; inset: 0;
+    background: repeating-linear-gradient(0deg, transparent, transparent 28px, rgba(5,150,105,0.03) 28px, rgba(5,150,105,0.03) 29px);
+  }
+  .lib-header {
+    background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 10px; padding: 10px 14px;
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 14px; position: relative; z-index: 2;
+  }
+  .lib-logo { font-size: 11px; font-weight: 700; color: #6EE7B7; letter-spacing: .08em; }
+  .lib-search { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 6px; padding: 5px 10px; font-size: 10px; color: rgba(255,255,255,0.4); width: 120px; }
+
+  .book-shelf {
+    background: rgba(0,20,15,0.7); border: 1px solid rgba(5,150,105,0.25);
+    border-radius: 10px; padding: 12px 8px; position: relative; z-index: 2;
+    display: grid; grid-template-columns: repeat(4,1fr); gap: 8px; margin-bottom: 12px;
+  }
+  .book-spine {
+    border-radius: 5px 2px 2px 5px; height: 80px;
+    display: flex; align-items: flex-end; justify-content: center; padding-bottom: 6px;
+    position: relative; cursor: default;
+  }
+  .book-spine p { color: rgba(255,255,255,0.85); font-size: 8px; font-weight: 600; writing-mode: vertical-rl; text-orientation: mixed; }
+
+  .lib-tags { display: flex; gap: 6px; position: relative; z-index: 2; flex-wrap: wrap; }
+  .lib-tag { background: rgba(255,255,255,0.12); border-radius: 100px; padding: 4px 10px; font-size: 9px; font-weight: 600; color: rgba(255,255,255,0.7); }
+
+  /* ── FEATURES STRIP ── */
+  .features-strip {
+    background: linear-gradient(90deg, var(--lib-mid), var(--lib));
+    display: grid; grid-template-columns: repeat(4,1fr);
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .feature-tile {
+    text-align: center; padding: 28px 16px;
+    border-right: 1px solid rgba(255,255,255,0.1);
+    transition: background 0.25s; cursor: default;
+  }
+  .feature-tile:last-child { border-right: none; }
+  .feature-tile:hover { background: rgba(255,255,255,0.08); }
+  .feature-tile .f-ico { font-size: 30px; margin-bottom: 10px; }
+  .feature-tile h3 { font-family: 'Fraunces', serif; font-size: 15px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+  .feature-tile p { font-size: 12px; color: rgba(255,255,255,0.65); line-height: 1.5; }
+
+  /* ── STATS BAR ── */
+  .stats-bar {
+    background: var(--navy-2);
+    border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    padding: 36px 5%;
+    display: grid; grid-template-columns: repeat(4,1fr);
+  }
+  .stat-item {
+    text-align: center; padding: 16px 20px;
+    border-right: 1px solid var(--border); transition: background 0.3s;
+  }
+  .stat-item:last-child { border-right: none; }
+  .stat-item:hover { background: rgba(5,150,105,0.05); }
+  .stat-num {
+    font-family: 'Fraunces', serif; font-size: 34px; font-weight: 800;
+    color: var(--gold);
+  }
+  .stat-lbl { color: var(--slate); font-size: 13px; margin-top: 5px; font-weight: 500; }
+
+  /* ── SHARED SECTION ── */
+  section { padding: 88px 5%; }
+
+  .section-label {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; font-weight: 700; letter-spacing: 0.1em;
+    color: var(--lib-lt); margin-bottom: 14px; text-transform: uppercase;
+  }
+  .section-label::before {
+    content: ''; width: 18px; height: 2px; background: var(--lib-lt);
+    display: inline-block; border-radius: 2px;
+  }
+  .section-title {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(26px,3vw,40px); font-weight: 800; line-height: 1.15;
+    margin-bottom: 14px; color: var(--navy);
+  }
+  .section-sub { color: #546E7A; font-size: 16px; line-height: 1.75; max-width: 560px; }
+  .section-head { margin-bottom: 52px; }
+  .section-head.center { text-align: center; }
+  .section-head.center .section-sub { margin: 0 auto; }
+  .section-head.center .section-label { justify-content: center; }
+  .section-head.center .section-label::before { display: none; }
+  .section-head.center .section-label::after {
+    content: ''; width: 18px; height: 2px; background: var(--lib-lt);
+    display: inline-block; border-radius: 2px;
+  }
+
+  /* ── LIBRARY CONTENT ── */
+  .content-section {
+    background: #F0FDF9;
+    background-image: radial-gradient(circle at 20% 50%, rgba(5,150,105,0.05) 0%, transparent 50%),
+                      radial-gradient(circle at 80% 20%, rgba(14,165,201,0.05) 0%, transparent 50%);
+  }
+  .content-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+
+  .content-card {
+    background: var(--white); border: 1px solid var(--border-lt);
+    border-radius: var(--radius); padding: 30px;
+    position: relative; overflow: hidden; transition: all 0.3s;
+  }
+  .content-card::after {
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, var(--lib), var(--lib-lt));
+    transform: scaleX(0); transform-origin: left; transition: transform 0.35s;
+  }
+  .content-card:hover::after { transform: scaleX(1); }
+  .content-card:hover { transform: translateY(-10px); border-color: rgba(5,150,105,0.25); box-shadow: 0 16px 40px rgba(5,150,105,0.1); }
+
+  .content-pill {
+    display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .06em;
+    padding: 4px 10px; border-radius: 100px; margin-bottom: 14px;
+    background: var(--lib-pale); color: var(--lib-mid);
+    border: 1px solid rgba(5,150,105,0.2);
+  }
+  .content-icon {
+    width: 52px; height: 52px; border-radius: 13px;
+    background: linear-gradient(135deg, rgba(5,150,105,0.1), rgba(16,185,129,0.1));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 24px; margin-bottom: 18px; transition: all 0.3s;
+  }
+  .content-card:hover .content-icon { transform: scale(1.08) rotate(4deg); background: linear-gradient(135deg, rgba(5,150,105,0.2), rgba(16,185,129,0.2)); }
+  .content-card h3 { font-family: 'Fraunces', serif; font-size: 17px; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+  .content-card p { color: #5A7080; font-size: 14px; line-height: 1.7; }
+
+  /* ── LANGUAGE LAB ── */
+  .lsrw-section {
+    background: #e9e9e9;
+    background-image: radial-gradient(ellipse at 90% 80%, rgba(14,165,201,0.04) 0%, transparent 60%);
+  }
+  .lsrw-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  .lsrw-content h2 { font-family: 'Fraunces', serif; font-size: 32px; font-weight: 700; margin-bottom: 14px; }
+  .lsrw-content p { color: #546E7A; font-size: 15px; line-height: 1.8; margin-bottom: 24px; }
+
+  .lsrw-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .lsrw-card {
+    background: var(--white); border: 1.5px solid var(--border-lt); border-radius: var(--radius-sm);
+    padding: 20px 18px; transition: all 0.2s;
+  }
+  .lsrw-card:hover { border-color: var(--lib); }
+  .lsrw-letter { font-family: 'Fraunces', serif; font-size: 32px; font-weight: 800; color: var(--lib); margin-bottom: 4px; }
+  .lsrw-card h4 { font-size: 14px; font-weight: 700; margin-bottom: 6px; }
+  .lsrw-card p { color: #546E7A; font-size: 12.5px; line-height: 1.6; }
+
+  .lsrw-visual {
+    background: linear-gradient(140deg, var(--navy-2), var(--navy-3));
+    border-radius: var(--radius); padding: 36px 30px;
+  }
+  .lsrw-visual h3 { font-family: 'Fraunces', serif; font-size: 18px; font-weight: 700; color: #fff; margin-bottom: 20px; }
+  .lsrw-skills { display: flex; flex-direction: column; gap: 14px; }
+  .lsrw-skill { display: flex; align-items: center; gap: 14px; }
+  .lsrw-skill-ico { width: 36px; height: 36px; background: rgba(255,255,255,0.12); border-radius: 9px; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+  .lsrw-skill-body { flex: 1; }
+  .lsrw-skill-name { font-size: 13px; font-weight: 600; color: #fff; margin-bottom: 5px; }
+  .lsrw-skill-bar { height: 6px; background: rgba(255,255,255,0.15); border-radius: 100px; overflow: hidden; }
+  .lsrw-skill-fill { height: 100%; border-radius: 100px; background: var(--gold); }
+  .lsrw-note { margin-top: 20px; padding: 14px 16px; background: rgba(255,255,255,0.1); border-radius: 10px; font-size: 12.5px; color: rgba(255,255,255,0.8); line-height: 1.6; }
+
+  /* ── HOME ACCESS ── */
+  .home-section {
+    background: #e9e9e9;
+    background-image: radial-gradient(circle at 80% 30%, rgba(14,165,201,0.05) 0%, transparent 50%);
+  }
+  .home-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  .home-content h2 { font-family: 'Fraunces', serif; font-size: 32px; font-weight: 700; margin-bottom: 14px; }
+  .home-content p { color: #546E7A; font-size: 15px; line-height: 1.8; margin-bottom: 24px; }
+
+  .home-features { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .home-feat {
+    background: var(--white); border: 1.5px solid var(--border-lt); border-radius: var(--radius);
+    padding: 18px 16px;
+  }
+  .home-feat .ico { font-size: 22px; margin-bottom: 8px; }
+  .home-feat h4 { font-size: 14px; font-weight: 700; margin-bottom: 5px; }
+  .home-feat p { color: #546E7A; font-size: 12.5px; line-height: 1.6; }
+
+  .home-visual {
+    background: linear-gradient(140deg, var(--navy-2), var(--navy-3));
+    border-radius: var(--radius); padding: 32px 28px; text-align: center;
+  }
+  .home-screen {
+    background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 12px; padding: 18px; margin-bottom: 16px;
+  }
+  .home-screen-top { display: flex; align-items: center; gap: 6px; margin-bottom: 12px; }
+  .home-screen-logo { width: 28px; height: 28px; border-radius: 6px; background: rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: #fff; }
+  .home-screen-name { font-size: 11px; font-weight: 600; color: rgba(255,255,255,0.8); }
+  .home-book-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; }
+  .home-book { background: rgba(255,255,255,0.12); border-radius: 6px; padding: 10px 6px; text-align: center; }
+  .home-book .ico { font-size: 18px; }
+  .home-book p { font-size: 9px; color: rgba(255,255,255,0.7); margin-top: 4px; font-weight: 500; }
+  .home-caption { color: rgba(255,255,255,0.7); font-size: 13px; }
+  .home-caption strong { color: var(--gold); }
+
+  /* ── IMPLEMENTATION ── */
+  .impl-section { background: var(--off); }
+  .impl-options { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .impl-card { border-radius: var(--radius); padding: 32px; border: 1.5px solid var(--border-lt); }
+  .impl-card.software-only { background: var(--white); }
+  .impl-card.end-to-end { background: linear-gradient(135deg, var(--lib-mid), var(--lib)); }
+  
+  .impl-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .06em; padding: 5px 12px; border-radius: 100px; margin-bottom: 16px; }
+  .software-only .impl-badge { background: var(--lib-pale); color: var(--lib); }
+  .end-to-end .impl-badge { background: rgba(255,255,255,0.2); color: #fff; }
+  
+  .impl-card h3 { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 700; margin-bottom: 10px; }
+  .software-only h3 { color: var(--navy); }
+  .end-to-end h3 { color: #fff; }
+  
+  .impl-card > p { font-size: 14px; line-height: 1.7; margin-bottom: 22px; }
+  .software-only > p { color: #546E7A; }
+  .end-to-end > p { color: rgba(255,255,255,0.78); }
+  
+  .impl-hw { margin-bottom: 18px; }
+  .impl-hw-title { font-size: 12px; font-weight: 700; letter-spacing: .05em; margin-bottom: 10px; }
+  .software-only .impl-hw-title { color: #546E7A; }
+  .end-to-end .impl-hw-title { color: rgba(255,255,255,0.6); }
+  
+  .impl-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .impl-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 13.5px; }
+  .impl-list li::before { content: '✓'; width: 18px; height: 18px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+  .software-only .impl-list li { color: #546E7A; }
+  .software-only .impl-list li::before { background: var(--lib-pale); color: var(--lib); }
+  .end-to-end .impl-list li { color: rgba(255,255,255,0.85); }
+  .end-to-end .impl-list li::before { background: rgba(255,255,255,0.2); color: var(--gold); }
+  
+  .impl-highlight { margin-top: 22px; padding: 14px 16px; border-radius: 10px; font-size: 13px; font-weight: 600; }
+  .software-only .impl-highlight { background: var(--lib-pale); color: var(--lib); }
+  .end-to-end .impl-highlight { background: rgba(255,255,255,0.15); color: var(--gold); }
+
+  /* ── FAQ ── */
+  .faq-section {
+    background: #e9e9e9;
+    background-image: radial-gradient(circle at 70% 30%, rgba(5,150,105,0.04) 0%, transparent 50%);
+  }
+  .faq-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+  .faq-list { display: flex; flex-direction: column; }
+  .faq-item { border-bottom: 1px solid var(--border-lt); }
+  .faq-q {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 18px 0; cursor: pointer; font-weight: 600; font-size: 15px;
+    color: var(--navy); list-style: none; gap: 16px;
+  }
+  .faq-q::-webkit-details-marker { display: none; }
+  details[open] .faq-q { color: var(--lib); }
+  .faq-chevron { font-size: 18px; flex-shrink: 0; color: var(--lib-lt); transition: transform .25s; }
+  details[open] .faq-chevron { transform: rotate(45deg); }
+  .faq-a { padding: 0 0 18px; color: #546E7A; font-size: 14.5px; line-height: 1.75; }
+
+  .seo-box {
+    background: var(--navy-2); border: 1px solid rgba(5,150,105,0.25);
+    border-radius: var(--radius); padding: 32px;
+  }
+  .seo-box h3 { font-family: 'Fraunces', serif; font-size: 20px; font-weight: 700; color: var(--white); margin-bottom: 16px; }
+  .seo-box p { color: var(--slate); font-size: 14.5px; line-height: 1.8; margin-bottom: 14px; }
+
+  /* ── CONTACT ── */
+  .contact-wrap { background: var(--white); padding: 88px 5%; }
+  .contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; max-width: 1100px; margin: 0 auto; }
+  .contact-left .section-title { color: var(--navy); }
+  .contact-left .section-sub { color: #546E7A; margin-bottom: 36px; }
+  
+  .contact-info-list { display: flex; flex-direction: column; gap: 18px; }
+  .contact-info-item { display: flex; align-items: center; gap: 16px; transition: transform 0.25s; }
+  .contact-info-item:hover { transform: translateX(5px); }
+  .ci-icon { width: 46px; height: 46px; border-radius: 12px; flex-shrink: 0; background: rgba(5,150,105,0.08); border: 1px solid rgba(5,150,105,0.2); display: flex; align-items: center; justify-content: center; font-size: 18px; transition: all 0.25s; }
+  .contact-info-item:hover .ci-icon { background: rgba(5,150,105,0.16); }
+  .ci-text { font-size: 14px; font-weight: 500; color: var(--navy); }
+
+  .contact-form {
+    background: var(--off); border: 1px solid var(--border-lt);
+    border-radius: 20px; padding: 38px; box-shadow: 0 8px 40px rgba(0,0,0,0.06);
+  }
+  .contact-form h3 { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 700; color: var(--navy); margin-bottom: 28px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+  .form-group label { font-size: 12px; font-weight: 700; color: var(--lib); letter-spacing: 0.05em; text-transform: uppercase; }
+  .form-group input, .form-group select, .form-group textarea {
+    border: 1.5px solid #D0DAE8; border-radius: 9px; padding: 12px 14px;
+    font-family: 'Plus Jakarta Sans', sans-serif; font-size: 14px; color: var(--navy);
+    background: var(--white); outline: none; transition: all 0.25s;
+  }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    border-color: var(--lib); box-shadow: 0 0 0 3px rgba(5,150,105,0.1);
+  }
+  .form-group textarea { resize: vertical; min-height: 88px; }
+ .form-submit {
+    width: 70%;
+   background: linear-gradient(135deg, var(--lib), var(--lib-lt));
+    color: var(--white); border: none; border-radius: 10px;
+    padding: 14px; font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 15px; font-weight: 700; cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(30,111,217,0.3);
+  }
+  .form-submit:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(30,111,217,0.45); }
+
+  /* ── FADE IN ── */
+  .fade-in { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .fade-in.visible { opacity: 1; transform: none; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 960px) {
+    .hero { grid-template-columns: 1fr; padding-bottom: 60px; }
+    .hero-visual { display: none; }
+    .features-strip { grid-template-columns: repeat(2,1fr); }
+    .stats-bar { grid-template-columns: repeat(2,1fr); }
+    .lsrw-layout, .home-layout { grid-template-columns: 1fr; }
+    .impl-options { grid-template-columns: 1fr; }
+    .faq-layout { grid-template-columns: 1fr; }
+    .contact-inner { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 620px) {
+    .features-strip { grid-template-columns: repeat(2,1fr); }
+    .stats-bar { grid-template-columns: 1fr; }
+    .stat-item { border-right: none; border-bottom: 1px solid var(--border); }
+    .stat-item:last-child { border-bottom: none; }
+    .form-row { grid-template-columns: 1fr; }
+    .home-features { grid-template-columns: 1fr; }
+    .lsrw-grid { grid-template-columns: 1fr; }
+    nav { padding: 0 4%; }
+    .nav-links { display: none; }
+    section { padding: 52px 4%; }
+  }
+   /* ── FOOTER ── */
+  footer {
+    background: var(--navy); border-top: 1px solid var(--border);
+    padding: 64px 5% 32px; color: var(--slate);
+  }
+  .footer-grid { display: grid; grid-template-columns: 2.2fr 1fr 1fr 1fr; gap: 44px; margin-bottom: 44px; }
+  .footer-brand-name { font-family: 'Fraunces', serif; font-weight: 700; font-size: 22px; color: var(--white); margin-bottom: 12px; }
+  .footer-brand-name span { color: var(--gold); }
+  .footer-desc { font-size: 14px; line-height: 1.7; margin-bottom: 20px; }
+  .footer-socials { display: flex; gap: 10px; }
+  .social-btn {
+    width: 36px; height: 36px; border-radius: 8px;
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
+    display: flex; align-items: center; justify-content: center;
+    text-decoration: none; color: var(--slate); font-size: 13px; font-weight: 700;
+    transition: all 0.25s ease;
+  }
+  .social-btn:hover { background: rgba(30,111,217,0.25); border-color: rgba(30,111,217,0.5); color: var(--white); transform: translateY(-3px); }
+  .footer-col h5 { font-size: 13px; font-weight: 700; color: var(--white); margin-bottom: 16px; letter-spacing: 0.04em; text-transform: uppercase; }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .footer-col ul a { color: var(--slate); text-decoration: none; font-size: 14px; transition: all 0.25s ease; display: inline-block; }
+  .footer-col ul a:hover { color: var(--white); transform: translateX(3px); }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; font-size: 13px; }
+
+</style>
+</head>
+<body>
+<!-- Fancy Floating Social Bar -->
+<div style="position: fixed; right: 16px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 8px; z-index: 999;">
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/9372381447" target="_blank" rel="noopener" aria-label="WhatsApp"
+    style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: #25D366; border-radius: 50%; text-decoration: none; box-shadow: 0 4px 15px rgba(37,211,102,0.4); transition: transform 0.2s ease, box-shadow 0.2s ease;"
+    onmouseover="this.style.transform='scale(1.2)'; this.style.boxShadow='0 6px 20px rgba(37,211,102,0.6)'"
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 15px rgba(37,211,102,0.4)'">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="white">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- Facebook -->
+  <a href="https://www.facebook.com/EdugeniusSoftwaresLLP/" target="_blank" rel="noopener" aria-label="Facebook"
+    style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: #1877F2; border-radius: 50%; text-decoration: none; box-shadow: 0 4px 15px rgba(24,119,242,0.4); transition: transform 0.2s ease, box-shadow 0.2s ease;"
+    onmouseover="this.style.transform='scale(1.2)'; this.style.boxShadow='0 6px 20px rgba(24,119,242,0.6)'"
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 15px rgba(24,119,242,0.4)'">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="white">
+      <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.235 2.686.235v2.97h-1.513c-1.491 0-1.956.931-1.956 1.886v2.269h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/>
+    </svg>
+  </a>
+
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/edugenius_softwares/" target="_blank" rel="noopener" aria-label="Instagram"
+    style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); border-radius: 50%; text-decoration: none; box-shadow: 0 4px 15px rgba(220,39,67,0.4); transition: transform 0.2s ease, box-shadow 0.2s ease;"
+    onmouseover="this.style.transform='scale(1.2)'; this.style.boxShadow='0 6px 20px rgba(220,39,67,0.6)'"
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 15px rgba(220,39,67,0.4)'">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="white">
+      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+    </svg>
+  </a>
+
+  <!-- YouTube -->
+  <a href="https://youtube.com/YOURCHANNEL" target="_blank" rel="noopener" aria-label="YouTube"
+    style="display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; background: #FF0000; border-radius: 50%; text-decoration: none; box-shadow: 0 4px 15px rgba(255,0,0,0.4); transition: transform 0.2s ease, box-shadow 0.2s ease;"
+    onmouseover="this.style.transform='scale(1.2)'; this.style.boxShadow='0 6px 20px rgba(255,0,0,0.6)'"
+    onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 15px rgba(255,0,0,0.4)'">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="white">
+      <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+    </svg>
+  </a>
+
+
+
+</div>
+<!-- NAV -->
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="index.html">
+    <div class="nav-logo-mark">
+      <img src="images/edugenius-logo.webp" alt="Edugenius">
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html#products">Products</a></li>
+    <li><a href="index.html#why">Why Us</a></li>
+    <li><a href="index.html#testimonials">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+     <li><a href="gallery.html">Gallery</a></li>
+  </ul>
+  <a class="nav-cta" href="#contact">Get a Demo</a>
+</nav>
+
+<!-- BREADCRUMB -->
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="index.html">Home</a><span>›</span>
+  <a href="index.html#products">Products</a><span>›</span>
+  E-Library &amp; Language Lab
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-glow-1"></div>
+  <div class="hero-glow-2"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      E-LIBRARY &amp; LANGUAGE LAB · KG TO CLASS 10
+    </div>
+    <h1>A World of Reading,<br><em>Writing &amp; Speaking</em><br>for Every Student</h1>
+    <p>India's most complete school digital library — animated e-books, e-newspapers, audio books, AI Story Writing, and a full LSRW Language Lab — for every student from KG to Class 10+, with home access included.</p>
+    <div class="hero-chips">
+      <span class="chip">📖 Animated E-Books with Voice</span>
+      <span class="chip">🤖 AI Story Writing Software</span>
+      <span class="chip">🎙️ LSRW Language Lab</span>
+      <span class="chip">🏠 Home Reading Access</span>
+    </div>
+    <div class="hero-btns">
+      <a class="btn-primary" href="#contact">Request a Free Demo →</a>
+      <a class="btn-outline" href="#content">Explore the Library</a>
+    </div>
+  </div>
+
+  <!-- Library Visual -->
+  <div class="hero-visual">
+    <div class="library-frame">
+      <div class="lib-header">
+        <span class="lib-logo">📚 LIBRARY</span>
+        <div class="lib-search">🔍 Search…</div>
+      </div>
+      <div class="book-shelf">
+        <div class="book-spine" style="background:linear-gradient(180deg,#7B1FA2,#9C27B0)"><p>Science</p></div>
+        <div class="book-spine" style="background:linear-gradient(180deg,#1565C0,#1976D2)"><p>Maths</p></div>
+        <div class="book-spine" style="background:linear-gradient(180deg,#2E7D32,#388E3C)"><p>English</p></div>
+        <div class="book-spine" style="background:linear-gradient(180deg,#E65100,#F57C00)"><p>History</p></div>
+        <div class="book-spine" style="background:linear-gradient(180deg,#00695C,#00897B)"><p>Nature</p></div>
+        <div class="book-spine" style="background:linear-gradient(180deg,#AD1457,#D81B60)"><p>Stories</p></div>
+        <div class="book-spine" style="background:linear-gradient(180deg,#4527A0,#5E35B1)"><p>Tales</p></div>
+        <div class="book-spine" style="background:linear-gradient(180deg,#37474F,#546E7A)"><p>News</p></div>
+      </div>
+      <div class="lib-tags">
+        <span class="lib-tag">📰 E-Newspapers</span>
+        <span class="lib-tag">🎵 Audio Books</span>
+        <span class="lib-tag">🎬 Animated</span>
+        <span class="lib-tag">🏆 Quizzes</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- FEATURES STRIP -->
+<div class="features-strip">
+  <div class="feature-tile"><div class="f-ico">📖</div><h3>Level 1</h3><p>Picture books & simple stories with voice narration</p></div>
+  <div class="feature-tile"><div class="f-ico">📚</div><h3>Level 2</h3><p>Chapter books & story-based quizzes</p></div>
+  <div class="feature-tile"><div class="f-ico">✨</div><h3>Level 3</h3><p>Full novels, magazines & writing programs</p></div>
+  <div class="feature-tile"><div class="f-ico">🏠</div><h3>Home Access</h3><p>School-branded portal for anytime reading</p></div>
+</div>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-item"><div class="stat-num">900+</div><div class="stat-lbl">Schools with E-Library</div></div>
+  <div class="stat-item"><div class="stat-num">KG–10+</div><div class="stat-lbl">Complete Grade Coverage</div></div>
+  <div class="stat-item"><div class="stat-num">4-in-1</div><div class="stat-lbl">Library + Lab + AI + Home</div></div>
+  <div class="stat-item"><div class="stat-num">🏠</div><div class="stat-lbl">Home Access Included</div></div>
+</div>
+
+<!-- CONTENT LIBRARY -->
+<section class="content-section fade-in" id="content">
+  <div class="section-head">
+    <div class="section-label">E-LIBRARY SOFTWARE</div>
+    <h2 class="section-title">A Vast Digital Collection — Far Beyond a School Bookshelf</h2>
+    <p class="section-sub">Thousands of titles across every reading format — all curriculum-aware, age-levelled, and accessible on any school device.</p>
+  </div>
+  <div class="content-grid">
+
+    <div class="content-card">
+      <span class="content-pill">FLAGSHIP</span>
+      <div class="content-icon">📖</div>
+      <h3>Animated E-Books</h3>
+      <p>Characters move, scenes animate, professional voice reads aloud. Especially powerful for early readers and visual learners.</p>
+    </div>
+
+    <div class="content-card">
+      <span class="content-pill">COLLECTION</span>
+      <div class="content-icon">📚</div>
+      <h3>E-Books Library</h3>
+      <p>Vast curated collection of fiction, non-fiction, classics, folk tales, and graded readers — organised by age and curriculum.</p>
+    </div>
+
+    <div class="content-card">
+      <span class="content-pill">DAILY</span>
+      <div class="content-icon">📰</div>
+      <h3>E-Newspapers</h3>
+      <p>Age-appropriate digital newspapers that build current affairs awareness. Available daily, curated for school audiences.</p>
+    </div>
+
+    <div class="content-card">
+      <span class="content-pill">MAGAZINES</span>
+      <div class="content-icon">📓</div>
+      <h3>E-Magazines</h3>
+      <p>Digital magazines across science, knowledge, sports and arts — sparking curiosity beyond the textbook.</p>
+    </div>
+
+    <div class="content-card">
+      <span class="content-pill">AUDIO</span>
+      <div class="content-icon">🎧</div>
+      <h3>Audio Books</h3>
+      <p>Full narrated audio books for auditory learners. Builds listening comprehension and pronunciation naturally.</p>
+    </div>
+
+    <div class="content-card">
+      <span class="content-pill">INTERACTIVE</span>
+      <div class="content-icon">🎮</div>
+      <h3>Story-Based Quizzes</h3>
+      <p>Comprehension quizzes and creative exercises after each book. Teachers receive automatic performance reports.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- LANGUAGE LAB -->
+<section class="lsrw-section fade-in" id="language-lab">
+  <div class="lsrw-layout">
+    <div class="lsrw-content">
+      <div class="section-label">LANGUAGE LAB</div>
+      <h2 class="section-title">LSRW: The Four Pillars of English Mastery</h2>
+      <p>Built around Listening, Speaking, Reading and Writing — ensuring complete English language competency. Every student practises at their own pace with structured modules and progressive difficulty.</p>
+      <div class="lsrw-grid">
+        <div class="lsrw-card">
+          <div class="lsrw-letter">L</div>
+          <h4>Listening</h4>
+          <p>Accent training, audio comprehension, following complex instructions.</p>
+        </div>
+        <div class="lsrw-card">
+          <div class="lsrw-letter">S</div>
+          <h4>Speaking</h4>
+          <p>Pronunciation drills, conversation practice with recorded feedback.</p>
+        </div>
+        <div class="lsrw-card">
+          <div class="lsrw-letter">R</div>
+          <h4>Reading</h4>
+          <p>Speed reading, comprehension, vocabulary in context.</p>
+        </div>
+        <div class="lsrw-card">
+          <div class="lsrw-letter">W</div>
+          <h4>Writing</h4>
+          <p>Structured exercises, grammar in use, creative prompts.</p>
+        </div>
+      </div>
+    </div>
+    <div class="lsrw-visual">
+      <h3>Skills Trained in the Language Lab</h3>
+      <div class="lsrw-skills">
+        <div class="lsrw-skill">
+          <div class="lsrw-skill-ico">🗣️</div>
+          <div class="lsrw-skill-body">
+            <div class="lsrw-skill-name">Speaking &amp; Conversation</div>
+            <div class="lsrw-skill-bar"><div class="lsrw-skill-fill" style="width:92%"></div></div>
+          </div>
+        </div>
+        <div class="lsrw-skill">
+          <div class="lsrw-skill-ico">🔊</div>
+          <div class="lsrw-skill-body">
+            <div class="lsrw-skill-name">Pronunciation &amp; Phonics</div>
+            <div class="lsrw-skill-bar"><div class="lsrw-skill-fill" style="width:88%"></div></div>
+          </div>
+        </div>
+        <div class="lsrw-skill">
+          <div class="lsrw-skill-ico">👂</div>
+          <div class="lsrw-skill-body">
+            <div class="lsrw-skill-name">Listening Comprehension</div>
+            <div class="lsrw-skill-bar"><div class="lsrw-skill-fill" style="width:85%"></div></div>
+          </div>
+        </div>
+        <div class="lsrw-skill">
+          <div class="lsrw-skill-ico">📖</div>
+          <div class="lsrw-skill-body">
+            <div class="lsrw-skill-name">Reading Speed &amp; Fluency</div>
+            <div class="lsrw-skill-bar"><div class="lsrw-skill-fill" style="width:90%"></div></div>
+          </div>
+        </div>
+        <div class="lsrw-skill">
+          <div class="lsrw-skill-ico">✍️</div>
+          <div class="lsrw-skill-body">
+            <div class="lsrw-skill-name">Creative Writing</div>
+            <div class="lsrw-skill-bar"><div class="lsrw-skill-fill" style="width:82%"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="lsrw-note">💡 The Language Lab trains school resource teachers who can then independently run sessions — ensuring sustainability after training.</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOME ACCESS -->
+<section class="home-section fade-in" id="home-access">
+  <div class="home-layout">
+    <div class="home-content">
+      <div class="section-label">HOME READING ACCESS</div>
+      <h2 class="section-title">Learning That Doesn't Stop at the School Gate</h2>
+      <p>Every student gets a login to a school-branded reading portal — accessible from home on any device. Parents see what their child is reading. Teachers see how much. Students read anytime, anywhere.</p>
+      <div class="home-features">
+        <div class="home-feat">
+          <div class="ico">🏫</div>
+          <h4>School Branding</h4>
+          <p>Portal carries your school's name and logo with every login.</p>
+        </div>
+        <div class="home-feat">
+          <div class="ico">📊</div>
+          <h4>Reading Reports</h4>
+          <p>Automatic reports show books read, time spent, and quiz scores.</p>
+        </div>
+        <div class="home-feat">
+          <div class="ico">📱</div>
+          <h4>Any Device</h4>
+          <p>Works on phones, tablets, laptops — no special hardware needed.</p>
+        </div>
+        <div class="home-feat">
+          <div class="ico">🔒</div>
+          <h4>Safe &amp; Moderated</h4>
+          <p>All content is age-appropriate and school-approved.</p>
+        </div>
+      </div>
+    </div>
+    <div class="home-visual">
+      <div class="home-screen">
+        <div class="home-screen-top">
+          <div class="home-screen-logo">📚</div>
+          <span class="home-screen-name">Your School · E-Library</span>
+        </div>
+        <div class="home-book-grid">
+          <div class="home-book"><div class="ico">📖</div><p>Stories</p></div>
+          <div class="home-book"><div class="ico">📰</div><p>News</p></div>
+          <div class="home-book"><div class="ico">🎧</div><p>Audio</p></div>
+          <div class="home-book"><div class="ico">📓</div><p>Mags</p></div>
+          <div class="home-book"><div class="ico">🎮</div><p>Quizzes</p></div>
+          <div class="home-book"><div class="ico">✍️</div><p>Writing</p></div>
+        </div>
+      </div>
+      <p class="home-caption">Students log in from <strong>home, anytime</strong> — parents and teachers track progress.</p>
+    </div>
+  </div>
+</section>
+
+<!-- IMPLEMENTATION -->
+<section class="impl-section fade-in" id="implementation">
+  <div class="section-head center">
+    <div class="section-label">IMPLEMENTATION OPTIONS</div>
+    <h2 class="section-title">Two Ways to Get the E-Library &amp; Language Lab</h2>
+    <p class="section-sub">Whether your school already has computer infrastructure or wants Edugenius to set everything up — there is a model for you.</p>
+  </div>
+  <div class="impl-options">
+    <div class="impl-card software-only">
+      <span class="impl-badge">SOFTWARE ONLY</span>
+      <h3>Use Your Own Infrastructure</h3>
+      <p>If your school already has computers and a lab room — we provide just the software. Faster to deploy, lower investment.</p>
+      <div class="impl-hw">
+        <div class="impl-hw-title">HARDWARE PROVIDED BY SCHOOL</div>
+        <ul class="impl-list">
+          <li>Computers &amp; Monitors</li>
+          <li>Headsets</li>
+          <li>Electrical wiring</li>
+          <li>Tables, chairs and décor</li>
+        </ul>
+      </div>
+      <div class="impl-hw">
+        <div class="impl-hw-title">EDUGENIUS PROVIDES</div>
+        <ul class="impl-list">
+          <li>E-Library software with full content</li>
+          <li>Language Lab software (LSRW)</li>
+          <li>Home access with school logo</li>
+          <li>Teacher training</li>
+          <li>Yearly content upgrades</li>
+        </ul>
+      </div>
+      <div class="impl-highlight">✓ Yearly competition access at nominal charge</div>
+    </div>
+
+    <div class="impl-card end-to-end">
+      <span class="impl-badge">⭐ RECOMMENDED</span>
+      <h3>Full End-to-End Setup</h3>
+      <p>Edugenius designs, supplies, installs and maintains everything — hardware, software, furniture, wiring. Your school just schedules the sessions.</p>
+      <div class="impl-hw">
+        <div class="impl-hw-title">HARDWARE BY EDUGENIUS</div>
+        <ul class="impl-list">
+          <li>Computers &amp; monitors (full set)</li>
+          <li>Headsets with microphones</li>
+          <li>All electrical wiring &amp; fittings</li>
+          <li>Tables, chairs and lab décor</li>
+        </ul>
+      </div>
+      <div class="impl-hw">
+        <div class="impl-hw-title">SOFTWARE &amp; SERVICES</div>
+        <ul class="impl-list">
+          <li>E-Library + Language Lab software</li>
+          <li>Home access portal with school logo</li>
+          <li>Unlimited teacher training</li>
+          <li>Yearly content upgrades</li>
+          <li>Dedicated engineer at school</li>
+          <li>Yearly student competitions</li>
+        </ul>
+      </div>
+      <div class="impl-highlight">🏆 One vendor. Everything covered. School reads from Day 1.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section fade-in" id="faq">
+  <div class="section-head">
+    <div class="section-label">FREQUENTLY ASKED QUESTIONS</div>
+    <h2 class="section-title">What Schools Ask About the E-Library</h2>
+  </div>
+  <div class="faq-layout">
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary class="faq-q">What is a school E-Library? <span class="faq-chevron">+</span></summary>
+        <p class="faq-a">A digital platform giving students access to thousands of books, newspapers, magazines and audio books on a computer or tablet — instead of physical books. Unlike a physical library, an E-Library is available 24 hours from home, never runs out of copies, and automatically tracks every student's reading activity.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">What does LSRW mean? <span class="faq-chevron">+</span></summary>
+        <p class="faq-a">LSRW stands for Listening, Speaking, Reading and Writing — the four core language skills. Most Indian schools focus on Reading and Writing for exams, while neglecting Listening and Speaking. The Edugenius Language Lab gives equal attention to all four skills.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">Can students access the library from home? <span class="faq-chevron">+</span></summary>
+        <p class="faq-a">Yes. The home access portal is responsive and works on smartphones, tablets, laptops and desktops. Students log in with school credentials and access the same library from home. All reading activity is tracked and reported to teachers.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">Our school already has computers. Can we use those? <span class="faq-chevron">+</span></summary>
+        <p class="faq-a">Absolutely. The Software Only model is designed for this. Edugenius installs the software on your existing computers. You provide the hardware and room; we provide software, content, training and home access. Faster and more cost-effective.</p>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">How often is the content updated? <span class="faq-chevron">+</span></summary>
+        <p class="faq-a">Content is updated yearly. New e-books, newspapers, magazines and Language Lab modules are added as part of the annual upgrade cycle. For the end-to-end model, these upgrades are included at no additional cost.</p>
+      </details>
+    </div>
+
+    <div class="seo-box">
+      <h3>Why Indian Schools Need a Digital Library Today</h3>
+      <p>India produces the world's largest number of English-language learners — yet most school graduates lack functional spoken English and independent reading habits. A traditional school library typically has a few hundred books for hundreds of students, is open for limited hours, and has no way to track reading.</p>
+      <p>The Edugenius E-Library changes this — thousands of titles, always available, with automatic tracking and home access built in. The Language Lab addresses the spoken English deficit directly, with structured LSRW modules giving every student individual practice time.</p>
+      <p>Schools across India have seen measurable improvements in student confidence, English exam performance, and reading scores within one academic year of implementation.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<div class="contact-wrap" id="contact">
+  <div class="contact-inner">
+    <div class="contact-left">
+      <div class="section-label">BOOK A FREE DEMO</div>
+      <h2 class="section-title">See the E-Library &amp; Language Lab Live</h2>
+      <p class="section-sub">Our team will demonstrate the animated e-books, Language Lab and writing software at your school — completely free.</p>
+      <div class="contact-info-list">
+        <div class="contact-info-item">
+          <div class="ci-icon">📞</div>
+          <span class="ci-text">+91-9326866901 / +91-7045171262</span>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon">✉️</div>
+          <span class="ci-text">Business@edugenius.in</span>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon">📍</div>
+          <span class="ci-text">62A Maker Tower F, Cuffe Parade, Mumbai – 400005</span>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon">🌐</div>
+          <span class="ci-text">www.edugenius.in</span>
+        </div>
+      </div>
+    </div>
+
+    <form class="contact-form" action="save-demo.php" method="POST">
+      <h3>Request a Demo</h3>
+      <input type="hidden" name="product_interest" value="E-Library & Language Lab">
+      
+      <div class="form-row">
+        <div class="form-group">
+          <label>School Name</label>
+          <input type="text" name="school_name" placeholder="Your school name" required>
+        </div>
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" name="person_name" placeholder="Principal / Director" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" name="phone" placeholder="+91 XXXXX XXXXX" required>
+        </div>
+        <div class="form-group">
+          <label>City / State</label>
+          <input type="text" name="city" placeholder="Mumbai, Maharashtra">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Infrastructure</label>
+        <select name="infrastructure">
+          <option value="">Select Option</option>
+          <option value="Yes — we have a computer lab already">Yes — we have a computer lab already</option>
+          <option value="No — we need full end-to-end setup">No — we need full end-to-end setup</option>
+          <option value="Partial — some computers available">Partial — some computers available</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Interested In</label>
+        <select name="solution_interest">
+          <option value="">Select Option</option>
+          <option value="E-Library + Language Lab (Full)">E-Library + Language Lab (Full)</option>
+          <option value="E-Library Only">E-Library Only</option>
+          <option value="Language Lab Only">Language Lab Only</option>
+        </select>
+      </div>
+
+    <input type="hidden" name="product_interest" value="Smart Classroom">
+  <div class="form-group">
+    <label>Message (Optional)</label>
+    <textarea name="message" placeholder="Any specific requirements or questions..."></textarea>
+  </div>
+  <div style="display: flex; align-items: center; justify-content: space-between;">
+    <button type="submit" class="form-submit">Send Demo Request →</button>
+    <a href="https://wa.me/919372381447" aria-label="Chat on WhatsApp" target="_blank" rel="noopener">
+      <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="#25D366">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+    </a>
+  </div>
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+    <div class="footer-brand-name">
+  <img src="images/edugenius-logo.webp" alt="Edugenius Logo">
+</div>
+      <p class="footer-desc">Transforming schools with future-ready technology. Trusted by 900+ schools across India — from Smart Classrooms to Space Labs.</p>
+    <div class="footer-socials">
+  <a class="social-btn" href="https://www.facebook.com/EdugeniusSoftwaresLLP/" target="_blank" aria-label="Facebook">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+    </svg>
+  </a>
+
+  <a class="social-btn" href="https://www.instagram.com/edugenius_softwares/" target="_blank" aria-label="Instagram">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+    </svg>
+  </a>
+
+  <a class="social-btn" href="https://www.linkedin.com/company/edugenius-softwares-llp" target="_blank" aria-label="LinkedIn">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+      <rect x="2" y="9" width="4" height="12"/>
+      <circle cx="4" cy="4" r="2"/>
+    </svg>
+  </a>
+
+  <a class="social-btn" href="https://www.threads.net/@edugenius_softwares" target="_blank" aria-label="Threads">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.5 12.068c0-3.52.85-6.374 2.495-8.423C5.845 1.341 8.598.16 12.18.136h.014c2.868.018 5.293.981 7.212 2.86 1.87 1.832 2.902 4.326 3.068 7.414l.026.49-.49.025c-.34.017-.68.026-1.02.026-2.394 0-4.246-.633-5.508-1.883-.47-.456-.838-.972-1.103-1.539-.402.48-.878.878-1.415 1.181-1.053.594-2.27.895-3.618.895-1.564 0-2.878-.467-3.8-1.35-.959-.919-1.446-2.22-1.446-3.764 0-1.632.567-2.98 1.638-3.897.996-.851 2.384-1.302 4.02-1.302 1.388 0 2.59.327 3.574.972.826.537 1.46 1.278 1.887 2.202.178-.744.252-1.538.22-2.37l-.01-.286.286-.01c.34-.012.68-.018 1.02-.018.34 0 .676.006 1.008.018l.286.01-.01.285c-.16 4.124-1.61 6.99-4.314 8.52-1.208.682-2.628 1.028-4.22 1.028zm-.012-2.4c2.9.02 5.16-.864 6.718-2.626 1.39-1.572 2.136-3.81 2.224-6.666-.276-.01-.552-.014-.83-.014-.277 0-.554.005-.83.014-.2 3.978-2.176 6.248-5.774 6.248-1.258 0-2.282-.344-2.964-.996-.616-.59-.94-1.418-.94-2.394 0-1.018.348-1.832.976-2.302.55-.415 1.308-.626 2.254-.626.854 0 1.56.19 2.098.566.494.348.814.842.95 1.468.042.196.064.4.064.61 0 .136-.008.27-.024.4.538-.302.94-.74 1.196-1.306.296-.652.446-1.484.446-2.474 0-1.292-.37-2.334-1.1-3.098-.782-.816-1.906-1.23-3.342-1.23-1.236 0-2.228.332-2.952.986-.682.616-1.028 1.498-1.028 2.622 0 1.112.32 1.986.952 2.596.658.634 1.618.956 2.772.956 1.086 0 2.042-.256 2.842-.762l.2-.128.13.198c.286.436.43.934.43 1.482 0 .752-.258 1.396-.766 1.912-.554.564-1.348.85-2.362.85z"/>
+    </svg>
+  </a>
+
+  <a class="social-btn" href="https://wa.me/YOUR_PHONE_NUMBER" target="_blank" aria-label="WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+    </svg>
+  </a>
+</div>
+    </div>
+    <div class="footer-col">
+      <h5>Products</h5>
+      <ul>
+        <li><a href="smart-classroom.html">Smart Classroom</a></li>
+        <li><a href="3d-maths-science-lab.html">3D Science Lab</a></li>
+        <li><a href="e-library-language-lab.html">E-Library &amp; Language Lab</a></li>
+        <li><a href="vr-lab.html">VR Lab</a></li>
+        <li><a href="space-astronomy-lab.html">Space &amp; Astronomy</a></li>
+        <li><a href="aiskill.html">AI Skill Lab</a></li>
+      </ul>
+    </div>
+   <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:+919326866901">+91-9326866901</a></li>
+        <li><a href="mailto:Business@edugenius.in">Business@edugenius.in</a></li>
+        <li><a href="#">Mumbai, India</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Edugenius Softwares LLP. All rights reserved.</span>
+    <span>Made with care for Indian Education</span>
+  </div>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
